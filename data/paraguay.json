@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-27T21:48:51+00:00",
+ "updated_at": "2026-11-28T21:48:26+00:00",
  "regulatory": [
+  {
+   "date": "2026-11-24",
+   "agency": "IPS",
+   "title_ko": "IPS 이식 환자들, 필수 의약품·소모품 부족 항의 시위",
+   "summary_ko": "IPS 이식환자협회 회원들이 중앙병원 앞에서 면역억제제 등 의약품과 소모품 부족에 항의하는 시위를 벌였고, 같은 시기 직원들은 예산 삭감 계획에 반대했다고 ABC 콜로르가 보도했다. 검색 요약 기준이며 본문은 확인하지 못했다.",
+   "importance": "medium",
+   "url": "https://www.abc.com.py/nacionales/2026/11/24/golpe-al-bolsillo-en-ips-pacientes-sin-farmacos-vitales-y-con-gastos-extremos/"
+  },
   {
    "date": "2026-11-20",
    "agency": "DINAVISA",
@@ -120,14 +128,6 @@
    "summary_ko": "보건부가 11월 2일 전염병 및 관련 질환 퇴치를 가속·지속하기 위한 국가행동계획의 검증 워크숍을 열었다. OPS/OMS가 소식을 전했으며 세부 내용은 확인되지 않았다.",
    "importance": "low",
    "url": "https://www.paho.org/es/noticias/2-11-2026-paraguay-valida-plan-accion-para-acelerar-sostener-eliminacion-enfermedades"
-  },
-  {
-   "date": "2026-10-30",
-   "agency": "MSPBS",
-   "title_ko": "산파 직무·역량 매뉴얼 18년 만에 개정",
-   "summary_ko": "OPS/OMS는 파라과이가 18년간 쓰던 산파(obstetra) 직무·역량 매뉴얼을 개정했다고 밝혔다. 10월 27일 공개된 새 매뉴얼은 모성 보건 서비스의 조직과 질 관리 강화를 목표로 한다.",
-   "importance": "low",
-   "url": "https://paho.org/es/noticias/30-10-2026-paraguay-actualiza-manual-funciones-perfiles-profesional-obstetra"
   }
  ]
 }
