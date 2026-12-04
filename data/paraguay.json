@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-03T21:48:22+00:00",
+ "updated_at": "2026-12-04T21:48:08+00:00",
  "regulatory": [
+  {
+   "date": "2026-12-04",
+   "agency": "DINAVISA",
+   "title_ko": "DINAVISA, 위조 오므니트로프(소마트로핀) 보건경보 제12/2026호 발령",
+   "summary_ko": "DINAVISA가 WHO 통보를 받아 미등록 위조 오므니트로프 15mg/1.5mL(소마트로핀) 1개 단위에 대해 A등급 보건경보를 발령했다. 독일어 라벨이 붙은 제품으로 파라과이에서 구매된 것으로 추정되며, 전문가·약국·유통업체에 조제·투여 금지와 신고를 요청했다. 5mg·10mg 등록 제품은 경보 대상이 아니다. 검색 요약 기준이며 본문은 확인하지 못했다.",
+   "importance": "high",
+   "url": "https://www.abc.com.py/nacionales/2026/12/04/dinavisa-emite-alerta-sanitaria-por-medicamento-hormonal-falsificado/"
+  },
   {
    "date": "2026-11-29",
    "agency": "IPS",
