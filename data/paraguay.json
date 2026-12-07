@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-06T21:48:24+00:00",
+ "updated_at": "2026-12-07T21:47:54+00:00",
  "regulatory": [
+  {
+   "date": "2026-12-06",
+   "agency": "DINAVISA",
+   "title_ko": "파라과이, WHO 글로벌 벤치마킹 도구(GBT)로 의약품·백신 규제체계 평가 공식 착수",
+   "summary_ko": "파라과이가 WHO 글로벌 벤치마킹 도구(GBT)를 활용한 의약품·백신·보건제품 규제체계 평가를 공식 시작했다. 11/20 DINAVISA의 WHO 국제 인증 절차 착수에 이은 후속 단계다(검색 스니펫 기반).",
+   "importance": "medium",
+   "url": "https://1000noticias.com.py/2026/12/06/paraguay-inicia-evaluacion-de-su-sistema-regulatorio-sanitario-con-estandares-de-la-oms/"
+  },
   {
    "date": "2026-12-04",
    "agency": "DINAVISA",
