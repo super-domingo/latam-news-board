@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T21:48:10+00:00",
+ "updated_at": "2026-12-10T21:47:59+00:00",
  "regulatory": [
   {
    "date": "2026-12-06",
@@ -72,14 +72,6 @@
    "summary_ko": "파라과이 보건부(MSPBS)가 자국 기술진이 개발한 전산 시스템으로 보건부 창고의 의약품 재고를 관리하고 환자 전달까지 배분을 추적한다고 발표했다. 의약품 조달·공급 투명성과 관련된 조치로, 본문은 열람하지 못하고 검색 요약만 확인했다.",
    "importance": "low",
    "url": "https://www.adndigital.com.py/salud-implementa-un-sistema-digital-para-controlar-stock-y-distribucion-de-medicamentos/"
-  },
-  {
-   "date": "2026-11-11",
-   "agency": "MSPBS",
-   "title_ko": "이분척추 환자 가족, 도뇨관 부족 항의 시위 예고",
-   "summary_ko": "ABC 콜로르에 따르면 이분척추(spina bifida) 환자 가족들이 공공병원의 도뇨관(sonda) 부족에 항의해 보건부 앞에서 시위를 벌일 예정이다. 공공 의료소모품 공급난을 보여 주는 사례로 보도됐다.",
-   "importance": "medium",
-   "url": "https://www.abc.com.py/nacionales/2026/11/11/crisis-en-salud-publica-protesta-por-falta-de-sondas-para-espina-bifida/"
   }
  ]
 }
