@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T21:49:01+00:00",
+ "updated_at": "2026-12-14T21:49:12+00:00",
  "items": [
   {
    "country": "UY",
@@ -410,6 +410,16 @@
    "summary_ko": "산미겔 법원이 바리오18 수레뇨스 조직원 53명에게 불법결사 혐의로 최대 45년형을 선고했다.",
    "source": "Infobae",
    "url": "https://www.infobae.com/el-salvador/2026/12/12/el-tribunal-de-san-miguel-condena-a-53-miembros-del-barrio-18-surenos-por-agrupaciones-ilicitas-en-el-salvador/"
+  },
+  {
+   "country": "PY",
+   "date": "2026-12-12",
+   "category": "정세",
+   "importance": "high",
+   "title_ko": "파라과이 폭풍 사망 13명으로 늘고 비상사태 확대…정전·단수 장기화",
+   "summary_ko": "12/8 강풍을 동반한 폭풍으로 사망자가 13명(이후 보도 14명)으로 늘었고, 정부는 아순시온과 5개 주에 선포한 30일 비상사태를 콘셉시온·산페드로로 확대했다. 12/13 기준 ANDE 고객 약 6.8만 곳이 정전 중이며 일부 지역 단수로 시위도 발생했다(검색 스니펫 기반).",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/12/temporal-en-paraguay-subio-a-13-el-numero-de-muertos-y-el-gobierno-amplio-el-estado-de-emergencia/"
   },
   {
    "country": "PE",
