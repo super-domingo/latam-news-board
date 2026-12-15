@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T21:49:12+00:00",
+ "updated_at": "2026-12-15T21:49:43+00:00",
  "regulatory": [
   {
    "date": "2026-12-12",
@@ -8,6 +8,14 @@
    "summary_ko": "IPS가 전국적 정전·인터넷 장애를 이유로 연금수급자의 생존증명서 제출 기한을 12월 말까지 연장했다(검색 스니펫 기반).",
    "importance": "low",
    "url": "https://www.hoy.com.py/nacionales/2026/12/12/ips-extiende-plazos-para-la-presentacion-de-la-fe-de-vida-ante-la-emergencia-nacional"
+  },
+  {
+   "date": "2026-12-11",
+   "agency": "MSPBS",
+   "title_ko": "폭풍 3일 뒤 병원 물·전력 불안정…발전기 가동, IPS 행동계획 가동",
+   "summary_ko": "12/8 폭풍 이후 파라과이 병원들이 상수도와 안정적 전력 없이 비상발전기로 운영 중이라고 보도됐다. IPS는 중앙병원·트라우마병원 등을 포함한 기관 행동계획을 가동했고, 보건부는 의료기관 발전기용 연료 확보 협약을 체결했다(검색 스니펫 기반).",
+   "importance": "medium",
+   "url": "https://www.abc.com.py/nacionales/2026/12/11/sin-agua-ni-energia-estable-asi-funcionan-los-hospitales-a-tres-dias-del-temporal/"
   },
   {
    "date": "2026-12-06",
