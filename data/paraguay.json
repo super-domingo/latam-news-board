@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-16T21:49:46+00:00",
+ "updated_at": "2026-12-17T21:49:09+00:00",
  "regulatory": [
+  {
+   "date": "2026-12-14",
+   "agency": "IPS",
+   "title_ko": "IPS, 생존증명 미제출 연금수급자도 예정일에 급여 수령 허용",
+   "summary_ko": "IPS가 생존증명(Fe de Vida) 절차를 아직 마치지 못한 은퇴·연금 수급자도 정해진 날짜에 급여를 받을 수 있도록 했다. 12/4에는 디지털 센서스 기한을 2027/1/7까지 연장했다(검색 스니펫 기반).",
+   "importance": "low",
+   "url": "https://prensamercosur.org/2026/12/14/paraguay-ips-da-mas-tiempo-a-jubilados-para-presentar-la-fe-de-vida/"
+  },
   {
    "date": "2026-12-12",
    "agency": "IPS",
@@ -56,22 +64,6 @@
    "summary_ko": "DINAVISA가 WHO의 국제 평가 절차를 시작했다. 파라과이의 의약품·백신 규제 통제 체계가 국제 품질·안전 기준에서 어느 수준인지 평가하는 것이 목적이며, 통과 시 의약품 규제기관 신뢰도 향상이 기대된다. 본문은 열람하지 못하고 검색 요약만 확인했다.",
    "importance": "medium",
    "url": "https://www.lanacion.com.py/pais/2026/11/20/mas-seguridad-en-medicamentos-dinavisa-inicia-proceso-de-certificacion-internacional-con-la-oms/"
-  },
-  {
-   "date": "2026-11-18",
-   "agency": "IPS",
-   "title_ko": "IPS, 3주간 의약품 300건 계약 체결했으나 부족 지속",
-   "summary_ko": "IPS 데를리스 레온 이사장이 3주간 의약품 공급 계약 300건 이상을 체결했지만 특히 항암제를 중심으로 부족이 계속된다고 인정했다. 유방암 치료제 레트로졸의 다음 입고분은 2주치에 그친다. 본문은 열람하지 못하고 검색 요약만 확인했다.",
-   "importance": "medium",
-   "url": "https://www.abc.com.py/nacionales/2026/11/18/ips-firmo-300-contratos-de-medicamentos-pero-el-faltante-persiste/"
-  },
-  {
-   "date": "2026-11-18",
-   "agency": "MSPBS",
-   "title_ko": "시우다드델에스테, IPS·보건부 의약품 불법 판매 적발",
-   "summary_ko": "시우다드델에스테 병원에서 여성 2명이 보건부(MSPBS)와 IPS 표시가 있는 의약품을 가입자에게 판매하려다 적발돼 의약품이 압수됐다. 압수품에는 마취·진정제 미다졸람이 포함됐고 사건은 검찰에 통보됐다. 의약품 유통 관리 허점을 보여주는 사례로, 본문은 열람하지 못하고 검색 요약만 확인했다.",
-   "importance": "low",
-   "url": "https://www.abc.com.py/este/2026/11/18/incautan-medicamentos-del-ips-y-del-ministerio-de-salud-que-dos-mujeres-ofrecian-a-asegurados/"
   }
  ]
 }
