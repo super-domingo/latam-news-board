@@ -1,6 +1,166 @@
 {
- "updated_at": "2026-12-17T21:49:09+00:00",
+ "updated_at": "2026-12-18T21:49:50+00:00",
  "items": [
+  {
+   "country": "UY",
+   "date": "2026-12-18",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "비야르도보 병원서 환자가 환자 살해",
+   "summary_ko": "ASSE에 따르면 몬테비데오 비야르도보 병원에서 입원 환자가 다른 환자를 공격해 사망했고 가해자는 구금됐다. 노조는 열악한 시설과 감염 격리 환자가 식당에 있었다고 주장했으며, ASSE는 내부조사에 착수하고 보건장관은 21일 ASSE 이사회를 소집했다.",
+   "source": "la diaria",
+   "url": "https://ladiaria.com.uy/salud/articulo/2026/12/una-usuaria-del-hospital-vilardebo-mato-a-otra-dentro-del-centro-de-salud-este-viernes"
+  },
+  {
+   "country": "SV",
+   "date": "2026-12-18",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "엘살바도르 입법부, 2027년 예산 124.2억 달러 승인",
+   "summary_ko": "입법의회가 2027년 국가예산 124억 2,100만 달러를 승인했다. 교육 분야 재원이 늘었다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/el-salvador/2026/12/18/la-asamblea-legislativa-aprueba-un-presupuesto-de-usd-12421-millones-para-el-gasto-publico-de-2027-en-el-salvador/"
+  },
+  {
+   "country": "SV",
+   "date": "2026-12-18",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "엘살바도르 유충지수 상승, 뎅기열 유행 위험 경고",
+   "summary_ko": "유충지수 상승으로 뎅기열 유행 위험에 대한 의료계 경고가 나왔다. 보건 당국 집계로 48주차까지 의심 사례가 누적 8,442건이다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/el-salvador/2026/12/18/alza-en-indices-larvarios-enciende-alertas-medicas-por-riesgo-de-brote-de-dengue-en-el-salvador/"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-18",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "셰인바움, 대법관 특별수당 복원 시도 비판",
+   "summary_ko": "셰인바움 대통령이 전직 대법원 구성원이 받던 특별 수당을 되살리려는 일부 대법관의 움직임을 '배신'이라 비판하고 공화국 긴축을 강조했다.",
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/18/politica/003n1pol?partner=rss"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-18",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "이주민의 날, ICE 구금 중 멕시코인 사망 우려",
+   "summary_ko": "국제 이주민의 날을 맞아 멕시코 정부가 ICE 구금 중 멕시코인의 반복된 사망에 깊은 우려를 표하고 미국 정부의 실효적 대응을 촉구했다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/mexico/2026/12/18/dia-internacional-del-migrante-muertes-bajo-custodia-del-ice-marcan-una-crisis-migratoria-entre-mexico-y-eeuu/"
+  },
+  {
+   "country": "HN",
+   "date": "2026-12-18",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "온두라스, 갱단 '로스 펠로네스' 20명 검거",
+   "summary_ko": "경찰이 테러단체로 지정된 범죄조직 '로스 펠로네스' 추정 조직원 20명을 촐루테카에서 검거했다. 안보방위위원회가 16일 이 조직을 테러단체로 선언했다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/honduras/2026/12/18/honduras-captura-a-20-presuntos-integrantes-de-los-pelones-tras-declarar-terrorista-a-la-estructura-criminal/"
+  },
+  {
+   "country": "HN",
+   "date": "2026-12-18",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "온두라스 의회, 2027년 예산 약 177억 달러 승인",
+   "summary_ko": "국회가 2027년 일반예산 4,553억 렘피라(약 177억 달러)를 찬성 98표로 승인했다. 교육과 치안 부문에 우선순위를 뒀다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/honduras/2026/12/18/honduras-aprueba-un-presupuesto-de-usd-17-700-millones-para-2027-con-mayores-fondos-para-educacion-y-seguridad/"
+  },
+  {
+   "country": "GT",
+   "date": "2026-12-18",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "아레발로 대통령, 2027년 예산 거부권 행사",
+   "summary_ko": "아레발로 대통령이 2027년 예산(법령 32-2026)을 수입 산정 오류와 보건·치안·교육 삭감을 이유로 의회에 되돌렸다. 헌법재판소 의견 후 의회가 재검토한다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/guatemala/2026/12/18/el-presidente-bernardo-arevalo-veta-el-presupuesto-de-2027-por-objeciones-constitucionales-y-financieras/"
+  },
+  {
+   "country": "EC",
+   "date": "2026-12-18",
+   "category": "정세",
+   "importance": "high",
+   "title_ko": "마나비 산비센테 산사태·홍수, 5명 사망",
+   "summary_ko": "엘니뇨 연계 폭우로 마나비주 산비센테 로스트레스세이보스 지역에 산사태·범람이 발생해 시장이 사망자 5명을 확인했다. 현장 매몰자는 6명 이상이라는 예비 보도가 있으나 당국이 아직 확인하지 않았다.",
+   "source": "El Comercio",
+   "url": "https://www.elcomercio.com/actualidad/ecuador/cinco-fallecidos-personas-desaparecidas-deslizamientos-e-inundaciones-san-vicente/"
+  },
+  {
+   "country": "EC",
+   "date": "2026-12-18",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "과야스·로스리오스·마나비 7개 하천 범람",
+   "summary_ko": "국가위험관리청(SNGR)이 18일 오전 7시 기준 과야스 3곳, 로스리오스 3곳, 마나비 1곳 등 7개 하천이 범람했다고 보고했다. 추가로 9개 하천은 수위 상승 추세다.",
+   "source": "El Universo",
+   "url": "https://www.eluniverso.com/comunidad/ecuador/tres-provincias-concentran-los-siete-rios-y-esteros-desbordados-este-viernes-18-de-diciembre-nota/"
+  },
+  {
+   "country": "CR",
+   "date": "2026-12-18",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "파르난데스 대통령, '마약정부' 의혹 의원과 대치",
+   "summary_ko": "라우라 페르난데스 대통령이 입법의회에 출석해 PLN 의원 살바도르 파디야에게 '마약정부' 의혹의 증거를 요구했다. 파디야가 '치노 탐' 관련 녹취를 틀었으나 대통령은 면식과 진위를 부인했다. 의원은 사법부의 분석을 요청했다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/costa-rica/2026/12/18/laura-fernandez-enfrenta-a-diputado-que-denuncia-un-supuesto-narcogobierno-en-costa-rica-y-desacredita-sus-pruebas-una-charlataneria/"
+  },
+  {
+   "country": "CR",
+   "date": "2026-12-18",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "코스타리카, 마약 용의자 3명 미국 인도",
+   "summary_ko": "코스타리카가 고위급 마약 용의자 3명을 미국으로 인도했다. 이 중에는 축구 클럽 전 회장과 카리브 남부 카르텔 두목으로 지목된 인물이 포함된다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/costa-rica/2026/12/18/costa-rica-extradita-a-tres-presuntos-narcotraficantes-a-estados-unidos-entre-ellos-un-expresidente-de-un-club-de-futbol-y-un-supuesto-lider-del-cartel-del-caribe-sur/"
+  },
+  {
+   "country": "CL",
+   "date": "2026-12-18",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "Minsal, 호흡기 바이러스 이례적 증가 보고",
+   "summary_ko": "12월 상반기 3,800여 검체 중 55.8%가 양성이며 인플루엔자 A가 주도했다. 호흡기 질환이 진료의 27.3%로 늘어 응급실에 부담을 주고 있다.",
+   "source": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/pais/salud/enfermedades-respiratorias/minsal-reporto-inusual-alza-de-circulacion-de-virus-respiratorios/2026-12-18/161654.html"
+  },
+  {
+   "country": "BZ",
+   "date": "2026-12-18",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "벨리즈 안보장관, 중대범죄 시 추가 비상사태 가능",
+   "summary_ko": "미셸 셰바트 국가안보장관이 중대 범죄가 확대되면 또 다른 비상사태를 선포할 수 있다고 밝혔다. 엘살바도르 방문 계획도 유지된다.",
+   "source": "Breaking Belize News",
+   "url": "https://www.breakingbelizenews.com/2026/12/18/michel-chebat-warns-another-state-of-emergency-could-be-declared-if-major-crime-escalates/"
+  },
+  {
+   "country": "BZ",
+   "date": "2026-12-18",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "벨리즈, 중미·대만 협력위 개최… 2,300만 달러 합의",
+   "summary_ko": "벨리즈에서 제19차 중미-대만 협력공동위원회가 열려 2027~2028년 대만의 지역 협력 자금 2,300만 달러에 합의했다.",
+   "source": "Breaking Belize News",
+   "url": "https://www.breakingbelizenews.com/2026/12/18/belize-hosts-xix-meeting-of-the-joint-commission-on-cooperation-between-central-america-and-taiwan/"
+  },
+  {
+   "country": "BO",
+   "date": "2026-12-18",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "라파스 교사 행진에 경찰 최루가스 진압",
+   "summary_ko": "라파스 교사들이 교육부 장관 사임을 요구하며 행진하던 중 경찰이 최루가스를 사용했다. 교사 측은 합의 이행, 직위 제도화 복원, 교육 분권화 중단을 요구한다.",
+   "source": "La Razón",
+   "url": "https://larazon.bo/sociedad/2026/12/18/policia-gasifica-la-marcha-de-maestros-en-la-paz/"
+  },
   {
    "country": "VE",
    "date": "2026-12-17",
@@ -32,6 +192,16 @@
    "url": "https://www.infobae.com/venezuela/2026/12/17/venezuela-firmo-un-nuevo-acuerdo-petrolero-con-repsol-y-las-indias-ongc-y-reliance/"
   },
   {
+   "country": "VE",
+   "date": "2026-12-17",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "베네수엘라 2027 예산 승인, 의약품 예산 적다는 지적",
+   "summary_ko": "스니펫 기준: 2027 예산이 승인돼 재량적 자원 통제를 강화한다는 분석이 나왔다. 분석가는 의약품 예산이 7,700만 달러에 그친다고 지적했다.",
+   "source": "Infobae",
+   "url": "https://infobae.com/venezuela/2026/12/17/venezuela-aprueban-un-presupuesto-que-consolida-el-control-discrecional-de-los-recursos"
+  },
+  {
    "country": "SV",
    "date": "2026-12-17",
    "category": "보건의료",
@@ -40,6 +210,36 @@
    "summary_ko": "입법위가 2027년 예산안(124.21억 달러)을 승인했다. 보건부는 14.93억 달러로 일부는 원격진료 Doctor SV에 배정된다.",
    "source": "Infobae",
    "url": "https://www.infobae.com/el-salvador/2026/12/17/aprueban-dictamen-del-presupuesto-salvadoreno-de-usd-12421-millones-para-2027/"
+  },
+  {
+   "country": "SV",
+   "date": "2026-12-17",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "검찰, 바리오18 지도부 563명 종신형 구형",
+   "summary_ko": "검찰이 대규모 재판에서 바리오18 지도부·조직원 563명에게 종신형을 구형했다(EFE 보도).",
+   "source": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/18/la-fiscalia-salvadorena-pide-cadena-perpetua-para-563-lideres-de-pandilla-barrio-18/"
+  },
+  {
+   "country": "SR",
+   "date": "2026-12-17",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "경찰청장, 법무장관에 재정·신속 결정 요청",
+   "summary_ko": "멜빈 피나스 경찰청장은 델라노 란드프레우흐트 법무안보장관의 경찰 방문 중 계획된 치안 활동이 지연되지 않도록 적시 재원과 신속한 결정을 요청했다. 디지털화·정보시스템·장비·인력 등 경찰 현대화에 필요한 행정적 지원도 요구했다.",
+   "source": "Suriname Herald",
+   "url": "https://www.srherald.com/suriname/2026/12/17/korpschef-pinas-vraagt-landvreugd-om-geld-en-daadkracht/"
+  },
+  {
+   "country": "SR",
+   "date": "2026-12-17",
+   "category": "보건의료",
+   "importance": "low",
+   "title_ko": "보건부, 의료선교회와 협력 구조 개편 추진",
+   "summary_ko": "미시에카바 보건장관은 보벤마로웨인·타파나호니 방문 후 보건부가 주도해 지역 수요에 맞춰 의료서비스를 구매하는 방식으로 의료선교회(MZ)와의 협력을 개편하겠다고 밝혔다. 무보험 주민, 약품 부족, 높은 환자 선박 이송비가 확인됐으며 2027년 2월 HIV·성병 예방·검진 캠페인을 계획 중이다.",
+   "source": "Starnieuws",
+   "url": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95361"
   },
   {
    "country": "PY",
@@ -60,6 +260,26 @@
    "summary_ko": "디에르 보건부 장관이 뎅기 백신 115만 도즈가 1월 18일에서 12월 말로 앞당겨 도착한다고 밝혔다. 리마 접종소는 7곳에서 22곳 이상으로 늘어난다.",
    "source": "RPP",
    "url": "https://rpp.pe/peru/actualidad/dengue-en-peru-minsa-anuncia-adelanto-de-un-millon-150-mil-vacunas-para-fines-de-diciembre-noticia-1723269"
+  },
+  {
+   "country": "PE",
+   "date": "2026-12-17",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "세나미, 18~20일 15개 지역 폭우 적색경보",
+   "summary_ko": "세나미가 피우라·툼베스 등 15개 지역에 18~20일 적색경보를 발령했다. 인데시 COEN은 카하마르카·람바예케·피우라·툼베스에 극심한 강우 위험을 경고했고 툼베스·피우라·치라 강 범람 우려가 크다.",
+   "source": "El Comercio (Perú)",
+   "url": "https://elcomercio.pe/peru/piura/lluvias-en-tumbes-y-piura-intensas-precipitaciones-este-16-y-17-de-diciembre-que-volveran-a-inundar-zonas-vulnerables-segun-senamhi-ultimas-noticia/"
+  },
+  {
+   "country": "PE",
+   "date": "2026-12-17",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "리마 2개 병원서 뎅기 백신 지역 제한 없이 접종",
+   "summary_ko": "보건부가 리마의 브레냐·산보르하 국립아동병원을 지역 제한 없이 뎅기 백신을 맞을 수 있는 접종처로 지정한다. 전문가위원회는 현재 6~20세인 접종 연령 확대를 검토 중이다.",
+   "source": "La República",
+   "url": "https://larepublica.pe/sociedad/2026/12/17/3-minsa-abrira-vacunacion-contra-el-dengue-en-hospitales-del-nino-de-brena-y-san-borja-sin-restriccion-geografica-1579691"
   },
   {
    "country": "PA",
@@ -90,6 +310,16 @@
    "summary_ko": "미국이 파나마 사업가 압둘·니달 와케드를 10년여 만에 클린턴 리스트에서 제외했다.",
    "source": "Infobae",
    "url": "https://www.infobae.com/panama/2026/12/17/estados-unidos-retira-a-los-empresarios-panamenos-abdul-y-nidal-waked-de-la-lista-clinton-tras-mas-de-diez-anos/"
+  },
+  {
+   "country": "PA",
+   "date": "2026-12-17",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "파나마 정부, 운하 수익 37.26억 달러 수령",
+   "summary_ko": "파나마 정부가 운하로부터 사상 최대 연간 기여금 37억 2,600만 달러를 국고로 받았다. 일부는 10월 지진 이후 복구에 쓸 예정이다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/panama/2026/12/17/gobierno-panameno-recibe-3726-millones-de-dolares-del-canal-y-destinara-recursos-a-la-reconstruccion-tras-el-terremoto/"
   },
   {
    "country": "NI",
@@ -152,6 +382,16 @@
    "url": "https://www.elheraldo.hn/honduras/congreso-recibe-envia-revision-10-000-firmas-iniciativa-pide-concluir-hospital-salama-PN32957800"
   },
   {
+   "country": "HN",
+   "date": "2026-12-17",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "온두라스 올해 뎅기열 의심 1.7만 건 돌파",
+   "summary_ko": "올해 뎅기열 의심 사례가 누적 17,425건, 중증 관련 사망 7명으로 집계됐다. 당국은 2027년 증가 가능성을 경고했다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/honduras/2026/12/17/honduras-supera-los-17000-casos-de-dengue-y-las-autoridades-advierten-sobre-un-posible-repunte/"
+  },
+  {
    "country": "GY",
    "date": "2026-12-17",
    "category": "보건의료",
@@ -170,6 +410,26 @@
    "summary_ko": "과테말라 의회가 임시 본회의에서 이사발·사카파 비상계엄 연장과 에스쿠인틀라 등으로의 확대를 승인했다. 30일간 적용된다.",
    "source": "Infobae",
    "url": "https://www.infobae.com/guatemala/2026/12/17/congreso-de-guatemala-ratifica-la-ampliacion-del-estado-de-sitio-en-cinco-territorios/"
+  },
+  {
+   "country": "GT",
+   "date": "2026-12-17",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "사카파 가우안 어린이 135명 집단 식중독",
+   "summary_ko": "사카파 가우안에서 어린이 135명이 식중독 증세를 보여 검찰이 직권 수사에 착수했다. 35명이 입원 중이며 초기 검체에서 대장균과 시겔라가 검출됐다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/guatemala/2026/12/18/tras-la-intoxicacion-de-135-ninos-en-guatemala-el-ministerio-publico-abrio-una-investigacion-de-oficio-algunos-siguen-hospitalizados/"
+  },
+  {
+   "country": "EC",
+   "date": "2026-12-17",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "노보아, 무기·탄약·폭발물법 시행령 공포",
+   "summary_ko": "노보아 대통령이 무기·탄약·폭발물법 시행령을 공포했다. 무기 분류, 소지·휴대 허가 절차, 추적 시스템을 규정하고 1인당 2정 한도, 휴대 2년·소지 5년 유효기간을 둔다.",
+   "source": "Primicias",
+   "url": "https://www.primicias.ec/seguridad/daniel-noboa-reglamento-ley-armas-municiones-explosivos-permisos-tenencia-139744/"
   },
   {
    "country": "CR",
@@ -232,6 +492,26 @@
    "url": "https://www.infobae.com/colombia/2026/12/17/los-colombianos-se-salvaron-de-pagar-mas-por-el-soat-los-combusitbles-y-en-aportes-que-otros-impuestos-elimino-el-congreso-de-la-ley-de-rescate/"
   },
   {
+   "country": "CO",
+   "date": "2026-12-17",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "ELN, 카타툼보 연말 공격 가능성 경고",
+   "summary_ko": "ELN 북동부 전선이 12월 17일자 성명에서 카타툼보 주민에게 성탄·연말 대규모 행사를 피하라고 했다. 증거 없이 '준군사 세력'의 테러 계획을 주장했으며 당국의 공식 입장은 아직 없다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/18/reaparecio-silvana-guerrero-cabecilla-del-eln-y-advirtio-posibles-ataques-armados-durante-navidad-y-fin-de-ano-en-el-catatumbo-macabra-estrategia-de-terror/"
+  },
+  {
+   "country": "CL",
+   "date": "2026-12-17",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "카스트 정부 9개월 새 4번째 내각 개편",
+   "summary_ko": "노동부 장관 이탈 뒤 18일 오전 8시 개각이 예정됐다. 슈알퍼·라미레스 의원의 입각은 확정이나 보직은 미정이고 린콘 에너지부 장관 이동은 검토 단계다.",
+   "source": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/17/cambio-de-gabinete-schalper-y-remirez-llegan-al-gobierno-y-kast-evalua-mover-a-rincon.shtml"
+  },
+  {
    "country": "BZ",
    "date": "2026-12-17",
    "category": "정세",
@@ -260,6 +540,16 @@
    "summary_ko": "보건부가 기존 TabNet을 대체하는 SUS 데이터 조회 플랫폼 TabNetBD를 공개했다. 일부 데이터는 아직 구버전으로만 조회할 수 있어 전환은 점진적으로 진행된다.",
    "source": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/saude-lanca-tabnetbd-nova-plataforma-de-consulta-de-dados-do-sus"
+  },
+  {
+   "country": "BR",
+   "date": "2026-12-17",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "의회, 2027년 예산 7.5조 헤알 승인",
+   "summary_ko": "의회가 합동회의에서 2027년 예산안(지출 7조5천억 헤알)을 승인해 대통령 재가를 기다린다. 의원 수정예산 574억 헤알, 재정 목표 732억 헤알이며 보건 지출은 2,830억 헤알로 책정됐다.",
+   "source": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
   },
   {
    "country": "BO",
@@ -292,6 +582,16 @@
    "url": "https://opinion.com.bo/pais/magisterio-anuncia-mas-protestas-vez-fenecido-estado-excepcion/202612171211271000624.html"
   },
   {
+   "country": "BO",
+   "date": "2026-12-17",
+   "category": "보건의료",
+   "importance": "low",
+   "title_ko": "정부 대변인, 신장·암 환자 지원 기부금 보고 요구",
+   "summary_ko": "대변인이 5월 대통령·장관들이 급여 50% 기부를 약속한 신장질환·암 환자 지원 실적 보고를 요청하겠다고 밝혔다. 상원의원은 5~9월 기부액이 298,412볼리비아노로 적다고 지적했다.",
+   "source": "Opinión",
+   "url": "https://www.opinion.com.bo/pais/vocero-pedira-informe-aportes-que-paz-ministros-comprometieron-pacientes-renales-cancer/202612171946341000650.html"
+  },
+  {
    "country": "AR",
    "date": "2026-12-17",
    "category": "보건의료",
@@ -300,6 +600,26 @@
    "summary_ko": "ANMAT가 규정 위반을 이유로 화장품 2개 브랜드(AZBA 포함)의 전 제품 판매를 금지했다. 문제가 시정될 때까지 모든 제형과 로트에 적용된다.",
    "source": "La Nación",
    "url": "https://www.lanacion.com.ar/sociedad/la-anmat-prohibio-varios-productos-cosmeticos-de-dos-marcas-por-irregularidades-nid17122026/"
+  },
+  {
+   "country": "AR",
+   "date": "2026-12-17",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "상원, 2027 예산·슈퍼RIGI 통과(하원 회부)",
+   "summary_ko": "상원이 2027년 예산을 44대27로, 슈퍼RIGI를 42대28로 통과시켰다. 대학 재원 등이 수정돼 두 안 모두 하원 최종 표결로 돌아간다. 오하라스카법은 40대27로 통과됐다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/"
+  },
+  {
+   "country": "AR",
+   "date": "2026-12-17",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "ANMAT, 화장품·배관세정제·의료기기 유통 금지",
+   "summary_ko": "ANMAT는 처분 7974/2026으로 ANZA·AZBA 화장품의 유통 중지와 회수를 명령했고, 7972/2026으로 등록 없는 배관세정제 판매를 금지했다. 7973/2026으로는 P.K. Distribuidora의 의료제품(HemoCue 마이크로큐벳) 주간(州間) 유통을 허가 전까지 금지했다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/sociedad/2026/12/17/la-anmat-prohibio-productos-de-limpieza-facial-un-detapacanerias-y-una-serie-de-insumos-medicos/"
   },
   {
    "country": "VE",
@@ -392,6 +712,16 @@
    "url": "https://andina.pe/agencia/noticia-normas-legales-congreso-amplia-primera-legislatura-ordinaria-20262027-1104082.aspx"
   },
   {
+   "country": "PE",
+   "date": "2026-12-16",
+   "category": "보건의료",
+   "importance": "low",
+   "title_ko": "보건부, 뎅기 유충 제거제 16톤 배포 개시",
+   "summary_ko": "보건부가 디헤사·세나레스를 통해 모기 유충 제거용 피리프록시펜 16톤 배포를 시작했다.",
+   "source": "El Comercio (Perú)",
+   "url": "https://elcomercio.pe/lima/sucesos/minsa-inicia-distribucion-de-16-toneladas-de-insumo-para-eliminar-larvas-del-zancudo-transmisor-del-dengue-ultimas-noticia/"
+  },
+  {
    "country": "PA",
    "date": "2026-12-16",
    "category": "정치·사회",
@@ -410,6 +740,16 @@
    "summary_ko": "라프렌사에 따르면 정권이 월네르 몰리나 예비역 대령을 항공(Aeronáutica) 직책에서 배제했다. 이달 군에 대한 두 번째 조치다.",
    "source": "La Prensa (NI)",
    "url": "https://www.laprensani.com/2026/12/16/politica/3824334-dictadura-saca-ficha-militar-de-aeronautica-segundo-golpe-ejercito-nicaragua"
+  },
+  {
+   "country": "NI",
+   "date": "2026-12-16",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "오르테가·무리요, 가족부-여성부 통합 지시",
+   "summary_ko": "오르테가·무리요 정권이 가족·청소년·아동부와 여성부를 합쳐 '생명·여성·가족부'를 신설하라고 지시했다. 여성부 장관은 12월 14일 해임 공고됐다. 의회는 국영 기초식량기업(Enabas) 폐지와 중미의회 의원 선거 폐지 개헌안도 처리했으며 개헌은 2027년 2차 승인이 필요하다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/nicaragua/2026/12/18/la-fusion-ministerial-que-ordeno-la-dictadura-de-ortega-y-murillo-tres-dias-despues-de-destituir-a-la-ministra-de-la-mujer-en-nicaragua/"
   },
   {
    "country": "MX",
@@ -490,6 +830,16 @@
    "summary_ko": "하원이 경제구제법 긍정 보고서를 찬성 105 대 반대 40으로 승인했다. 정부는 12월 17~21일 임시회기를 소집했고, 건강보험 분담금 인상안이 포함돼 있다.",
    "source": "Infobae",
    "url": "https://www.infobae.com/colombia/2026/12/16/camara-de-representantes-aprobo-la-ponencia-positiva-de-la-ley-de-rescate-economico-impulsada-por-el-gobierno-que-sigue/"
+  },
+  {
+   "country": "CO",
+   "date": "2026-12-16",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "보건감독청, 'Súper Radar 2.0' 재개",
+   "summary_ko": "국가보건감독청(Supersalud)이 민원, EPS 재무·부채, 자금 흐름(UPC·직접지급)을 보여주는 플랫폼 Súper Radar 2.0을 재출시했다. 2027년에 기능이 추가될 예정이다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/16/super-radar-20-permitira-revisar-deudas-de-eps-reclamos-de-usuarios-y-flujo-de-recursos-en-salud/"
   },
   {
    "country": "CL",
@@ -592,6 +942,26 @@
    "url": "https://www.infobae.com/sociedad/2026/12/16/la-anmat-prohibio-shampoos-anticaida-tratamientos-capilares-y-unas-botas-de-compresion/"
   },
   {
+   "country": "AR",
+   "date": "2026-12-16",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "하원, 선거개혁안 통과…2027 예비선거 중단",
+   "summary_ko": "하원이 찬성 139, 반대 113, 기권 1로 선거개혁안을 통과시켜 2027년 대선 예비선거(PASO)를 중단했다. 2심 확정 유죄자의 출마를 막는 피차 림피아(Ficha Limpia)와 정당 방송시간 절반 축소도 담겼다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/16/diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-las-elecciones-presidenciales-de-2027/"
+  },
+  {
+   "country": "VE",
+   "date": "2026-12-15",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "델시 로드리게스, EU 대사 소환해 제재 철회 요구",
+   "summary_ko": "델시 로드리게스가 EU 대사를 불러 2017년부터 이어진 자신에 대한 제재를 EU 의제에서 빼라고 요구했다. 브뤼셀이 스페인 요청으로 논의를 미룬 데 따른 것이며, 스페인 차기 정부의 투자 위험도 경고했다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/16/delcy-rodriguez-convoco-al-embajador-de-la-ue-en-venezuela-para-exigir-que-retiren-de-la-agenda-las-sanciones-en-su-contra/"
+  },
+  {
    "country": "UY",
    "date": "2026-12-15",
    "category": "정세",
@@ -620,6 +990,26 @@
    "summary_ko": "하원이 속도위반 과태료를 절반으로 줄이는 법을 최종 승인했다. 상원이 수정한 안을 하원이 받아들였으며 야당 의원들이 2월에 발의한 법안이다.",
    "source": "la diaria",
    "url": "https://ladiaria.com.uy/politica/articulo/2026/12/diputados-aprobo-definitivamente-la-ley-que-reduce-el-valor-de-las-multas-por-exceso-de-velocidad/"
+  },
+  {
+   "country": "UY",
+   "date": "2026-12-15",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "의회, 단일전문 정신병원 신규 입원 금지 복원",
+   "summary_ko": "하원이 만장일치로 정신보건법 38조를 복원해 단일전문(monovalente) 시설의 신규 입원을 다시 금지했다. 지난 예산법에서 변경된 조항으로, 상원 승인 후 최종 확정됐다.",
+   "source": "la diaria",
+   "url": "https://ladiaria.com.uy/salud/articulo/2026/12/diputados-dio-sancion-definitiva-al-proyecto-que-prohibe-nuevas-internaciones-en-centros-de-salud-mental-monovalentes/"
+  },
+  {
+   "country": "UY",
+   "date": "2026-12-15",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "조산아 어머니 특별 출산휴가법 확정",
+   "summary_ko": "상원이 37주 전 출생해 입원한 신생아 어머니를 위한 특별 신생아 돌봄휴가 법안을 최종 승인했다. 신생아 입원 기간은 출산휴가에서 제외되며, 민간 근로자는 출산 보조금 상당의 급여를 받는다.",
+   "source": "la diaria",
+   "url": "https://ladiaria.com.uy/salud/articulo/2026/12/el-senado-aprobo-una-licencia-especial-para-madres-de-bebes-prematuros-que-requieren-internacion/"
   },
   {
    "country": "SV",
@@ -680,6 +1070,16 @@
    "summary_ko": "12월 15일 브로콥혼도 금광 채굴권 지역의 경비원 2명이 불법 M16 소총을 소지한 혐의로 체포됐다. 무기를 공급한 것으로 보이는 세 번째 용의자도 붙잡혔다.",
    "source": "Suriname Herald",
    "url": "https://www.srherald.com/suriname/2026/12/17/beveiligers-goudconcessie-brokopondo-opgepakt-met-illegale-m16-vuurwapens/"
+  },
+  {
+   "country": "SR",
+   "date": "2026-12-15",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "법무장관, 경찰 단속 해이 비판",
+   "summary_ko": "란드프레우흐트 법무안보장관은 경찰 아카데미 방문에서 단속 현장의 무질서가 정상처럼 굳어졌다며 가능한 한 빨리 벗어나야 한다고 말했다. 같은 날 시작된 전기자전거 등록과 국회 계류 중인 경찰 업무 지원 법안도 언급했다.",
+   "source": "Suriname Herald",
+   "url": "https://www.srherald.com/suriname/2026/12/15/landvreugd-wil-af-van-lakse-politiehandhaving-we-moeten-zo-snel-mogelijk-afstappen-van-deze-wanorde/"
   },
   {
    "country": "PY",
@@ -972,6 +1372,26 @@
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/farmacia-popular-vai-ofertar-medicamentos-manipulados-pediatricos"
   },
   {
+   "country": "BR",
+   "date": "2026-12-15",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "브라질 엠폭스 확산, 올해 2,692건",
+   "summary_ko": "보건부 집계로 올해 엠폭스 확진은 2,692건으로 2025년(1,075건)의 두 배 이상이며 사망 4건이다. 상파울루 897건, 리우 801건이다. 12월 10일 백신 2만5천 회분이 입고됐으나 우선 대상자에게만 접종하며 국가 비상사태 선포는 없다.",
+   "source": "O Povo (BBC News Brasil)",
+   "url": "https://opovo.com.br/agencia/bbc/2026/12/15/por-que-o-brasil-vive-surto-de-mpox-o-que-se-sabe-e-o-que-nao-se-sabe-sobre-os-novos-casos-da-doenca.html"
+  },
+  {
+   "country": "BR",
+   "date": "2026-12-15",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "STF, 주5일제(5x2) 시행 유지 8대2 결정",
+   "summary_ko": "STF 전원재판부가 12월 16일부터 주5일·주40시간제 시행을 유지하기로 8대2로 결정했다. 1년 전환기(주 42시간)에는 추가 2시간을 5일에 나눠 하루 8시간 24분까지 초과수당 없이 근무할 수 있다. 정부 계약의 경제적 균형 재조정 기한은 1년에서 6개월로 줄었다.",
+   "source": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra"
+  },
+  {
    "country": "BO",
    "date": "2026-12-15",
    "category": "정치·사회",
@@ -1172,6 +1592,16 @@
    "url": "https://www.infobae.com/panama/2026/12/14/panama-inicia-reuniones-tecnicas-con-la-oms-para-reglamentar-la-ley-sobre-la-eliminacion-de-grasas-trans/"
   },
   {
+   "country": "PA",
+   "date": "2026-12-14",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "파나마 병원 5곳 점유율 85% 초과",
+   "summary_ko": "사회보험공단(CSS) 병원 센서스(12/14)에서 전체 점유율은 74.9%, 5개 병원이 85%를 넘었고 치리키그란데 병원은 100%였다. 뎅기열·호흡기 감염 입원 환자가 180명이며 성인 ICU 점유율은 71.7%다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/panama/2026/12/15/cinco-hospitales-de-panama-superan-el-85-de-ocupacion-mientras-el-dengue-y-las-infecciones-respiratorias-presionan-la-atencion-medica/"
+  },
+  {
    "country": "HN",
    "date": "2026-12-14",
    "category": "정세",
@@ -1230,6 +1660,26 @@
    "summary_ko": "재무장관이 12월 14일 국회에 생물다양성 보전 및 주택 인프라용 약 1.2억 달러 규모 차관 협정 2건을 제출했다.",
    "source": "Guyana Chronicle",
    "url": "https://guyanachronicle.com/2026/12/15/guyana-secures-us120m-for-biodiversity-conservation-housing-infrastructure/"
+  },
+  {
+   "country": "GY",
+   "date": "2026-12-14",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "의회, 경범죄 대체형(사회봉사·통행금지) 법안 통과",
+   "summary_ko": "국회가 경미 범죄에 사회봉사, 통행금지, 전자감독, 재활 프로그램 등을 적용하는 형사사법(대체형) 법안을 통과시켰다. 감독 권한은 경찰에서 보호관찰관 등으로 넘어간다.",
+   "source": "Guyana Chronicle",
+   "url": "https://guyanachronicle.com/2026/12/15/national-assembly-passes-bill-introducing-community-service-curfew-orders-for-minor-offences/"
+  },
+  {
+   "country": "GY",
+   "date": "2026-12-14",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "정부, 베네수엘라 정치범 석방 환영…가이아나인 포함",
+   "summary_ko": "베네수엘라가 석방한 정치범에 가이아나 국민 레이 누르하산이 포함됐으며 정부가 이를 환영했다. 석방일은 12월 14일이다.",
+   "source": "News Room Guyana",
+   "url": "https://newsroom.gy/2026/12/17/guyanese-man-among-political-prisoners-released-by-interim-venezuelan-president"
   },
   {
    "country": "GT",
@@ -1372,6 +1822,16 @@
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
   },
   {
+   "country": "BR",
+   "date": "2026-12-14",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "ANVISA, 위조 보툴리눔 톡신·의료용 산소 회수",
+   "summary_ko": "ANVISA는 위조로 확인된 보툴리눔 톡신 레티보 200UI 2개 로트(HGB25045, HGA25094)의 압수와 유통·판매·사용 금지를 결정했다. 같은 날 화이트마르틴스의 의료용 산소 3개 로트도 밸브 품질 이탈로 자발적 회수·판매 중단됐다.",
+   "source": "ANVISA",
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-toxina-botulinica-falsificada-1"
+  },
+  {
    "country": "BO",
    "date": "2026-12-14",
    "category": "정치·사회",
@@ -1450,6 +1910,16 @@
    "summary_ko": "정부가 1월 9일 부채 만기에 대비해 국제은행과 협의를 서두르고 IMF 이사회 검토를 기다리고 있다고 La Nación이 보도했다. 중국 통화스왑 활용도 거론된다.",
    "source": "La Nación",
    "url": "https://lanacion.com.ar/economia/el-gobierno-acelera-las-gestiones-con-los-bancos-y-espera-el-aval-del-fmi-esta-semana-nid14122026"
+  },
+  {
+   "country": "AR",
+   "date": "2026-12-14",
+   "category": "보건의료",
+   "importance": "low",
+   "title_ko": "가라한 병원 '내부 사보타주' 의혹 공방",
+   "summary_ko": "가라한 소아병원 측이 11월 말~12월 초 배관 파손·침수를 사보타주로 의심하고, 2025년 점거에 가담한 직원 38명의 징계와 연결지었다. ATE·APyT 노조는 이를 부인했고 루고네스 보건장관은 확인 시 제재를 약속했다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/14/nuevo-conflicto-en-el-hospital-garrahan-las-autoridades-denunciaron-un-posible-sabotaje-contra-las-instalaciones/"
   },
   {
    "country": "VE",
@@ -1710,256 +2180,6 @@
    "summary_ko": "현대자동차가 현지 Hyundai Motor Argentina 지분 과반을 인수해 자체 법인으로 진출한다고 보도됐다.",
    "source": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/13/cambio-de-estrategia-por-que-la-tercera-automotriz-del-mundo-desembarca-con-filial-propia-en-argentina/"
-  },
-  {
-   "country": "VE",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "스페인 의원, 카라카스서 마차도 면담",
-   "summary_ko": "카예타나 알바레스 데 톨레도 유럽의회 의원이 카라카스에서 마리아 코리나 마차도를 만나 지지를 밝혔고, 300명 넘는 정치범 문제를 언급했다.",
-   "source": "Infobae",
-   "url": "https://infobae.com/espana/2026/12/12/cayetana-alvarez-de-toledo-se-reune-con-maria-corina-machado-en-caracas-para-apoyar-a-la-lider-opositora-venezuela-tendra-en-el-gobierno-de-feijoo-su-mas-solido-y-activo-aliado"
-  },
-  {
-   "country": "SV",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "산미겔 법원, 바리오18 조직원 53명 유죄",
-   "summary_ko": "산미겔 법원이 바리오18 수레뇨스 조직원 53명에게 불법결사 혐의로 최대 45년형을 선고했다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/el-salvador/2026/12/12/el-tribunal-de-san-miguel-condena-a-53-miembros-del-barrio-18-surenos-por-agrupaciones-ilicitas-en-el-salvador/"
-  },
-  {
-   "country": "PY",
-   "date": "2026-12-12",
-   "category": "정세",
-   "importance": "high",
-   "title_ko": "파라과이 폭풍 사망 13명으로 늘고 비상사태 확대…정전·단수 장기화",
-   "summary_ko": "12/8 강풍을 동반한 폭풍으로 사망자가 13명(이후 보도 14명)으로 늘었고, 정부는 아순시온과 5개 주에 선포한 30일 비상사태를 콘셉시온·산페드로로 확대했다. 12/13 기준 ANDE 고객 약 6.8만 곳이 정전 중이며 일부 지역 단수로 시위도 발생했다(검색 스니펫 기반).",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/america/america-latina/2026/12/12/temporal-en-paraguay-subio-a-13-el-numero-de-muertos-y-el-gobierno-amplio-el-estado-de-emergencia/"
-  },
-  {
-   "country": "PE",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "상원, 소규모·수공업 광업법(MAPE) 승인",
-   "summary_ko": "상원이 MAPE법을 찬성 40, 반대 13, 기권 2로 승인해 Reinfo를 2026년 12월 31일 종료하기로 했다. 등록자에게는 내년 12월까지 적응 기간이 주어지며 광업에너지부가 60일 내 시행규칙을 마련해야 한다.",
-   "source": "Andina",
-   "url": "https://andina.pe/agencia/noticia-senado-aprueba-ley-mape-y-fija-cierre-definitivo-del-reinfo-al-31-diciembre-del-2026-1103542.aspx"
-  },
-  {
-   "country": "PE",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "high",
-   "title_ko": "MAPE법 반발 광부 도로봉쇄, 정부 공권력 경고",
-   "summary_ko": "상원이 MAPE법(찬성 40, 반대 13)을 통과시켜 REINFO가 12월 31일 종료되자 비공식 광부들이 무기한 전국 파업과 도로봉쇄에 들어갔다. 라이브스·카할 등 5개 지역 21개 지점이 막혔고 2명이 제때 이송되지 못해 사망했다. 갈라레타 총리는 봉쇄가 이어지면 경찰·검찰로 도로를 정리하겠다고 밝혔다.",
-   "source": "RPP",
-   "url": "https://rpp.pe/politica/gobierno/gobierno-dice-que-usara-la-fuerza-publica-si-mineros-informales-no-levantan-bloqueos-tras-aprobacion-de-la-ley-mape-noticia-1722521"
-  },
-  {
-   "country": "PE",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "페루 아레키파 광부, 상원 MAPE법 통과 뒤 봉쇄 해제",
-   "summary_ko": "오코냐 다리에서 5일간 이어진 소규모 광부 봉쇄가 풀리고 광부들이 작업장으로 복귀했다. 상원이 MAPE법 적응 기간을 1년으로 늘리자 해제했으며 교통은 재개됐으나 정체가 남아 있다.",
-   "source": "RPP",
-   "url": "https://rpp.pe/peru/arequipa/arequipa-mineros-artesanales-desbloquearon-la-panamericana-sur-en-ocona-noticia-1722537"
-  },
-  {
-   "country": "PA",
-   "date": "2026-12-12",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "OAS 파나마 회의, TIAR 재활성화 합의 불발",
-   "summary_ko": "파나마에서 열린 OAS 각료회의(12/11~12)에서 상호원조조약(TIAR) 재활성화 제안이 합의를 얻지 못했다. 범죄 대응 협력에 관한 비구속적 파나마 선언은 채택됐다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/panama/2026/12/13/propuesta-de-reactivar-el-tratado-interamericano-de-asistencia-reciproca-no-logra-consenso-en-reunion-de-la-oea-en-panama/"
-  },
-  {
-   "country": "NI",
-   "date": "2026-12-12",
-   "category": "보건의료",
-   "importance": "low",
-   "title_ko": "PAHO, 니카라과 가계 직접 의료비 부담 최고",
-   "summary_ko": "PAHO 보고서에 따르면 니카라과는 중남미·카리브에서 과도한 가계 직접 의료비 부담이 가장 크며 인구의 10.5%가 영향을 받는다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/nicaragua/2026/12/12/nicaragua-registra-el-mayor-gasto-directo-elevado-en-salud-de-america-latina-y-el-caribe/"
-  },
-  {
-   "country": "MX",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "감사원, 로차 모야 등 계좌동결 요청 보도",
-   "summary_ko": "인포바에 생중계 보도에 따르면 연방감사원(ASF)이 시날로아 주지사 휴직 중인 루벤 로차 모야와 사무엘 가르시아의 은행계좌 동결을 요청했다. 세부 사항은 추가 확인이 필요하다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/mexico/2026/12/12/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-viernes-12-de-diciembre-asf-pide-congelar-cuentas-bancarias-de-ruben-rocha-moya-y-samuel-garcia/"
-  },
-  {
-   "country": "HN",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "아스푸라, 육군 창설 기념식서 마약 척결 다짐",
-   "summary_ko": "아스푸라 대통령이 육군 201주년 기념식에서 '첫 번째 군인'을 자처하며 마약·조직범죄 대응 강화를 약속했다. 내년 장비 지급도 언급했다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/honduras/2026/12/12/asfura-se-declara-el-primer-soldado-de-honduras-y-promete-fortalecer-la-lucha-contra-el-narcotrafico/"
-  },
-  {
-   "country": "GY",
-   "date": "2026-12-12",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "GPL, 연말 전 20MW 발전용량 추가 추진",
-   "summary_ko": "GPL이 연말 성수기를 앞두고 임시 디젤 발전 20MW를 계통에 추가하는 작업을 진행 중이며 12월 15일 공급을 목표로 한다.",
-   "source": "Guyana Chronicle",
-   "url": "https://guyanachronicle.com/2026/12/12/gpl-advances-efforts-to-add-20mw-of-generation-capacity-to-grid-for-christmas-season/"
-  },
-  {
-   "country": "GY",
-   "date": "2026-12-12",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "알리 대통령, 2027 예산 준비 착수 밝혀",
-   "summary_ko": "알리 대통령은 2027년 예산 준비가 진행 중이며 모든 공공 지출이 국민 삶을 개선해야 한다는 원칙을 따른다고 밝혔다.",
-   "source": "Guyana Chronicle",
-   "url": "https://guyanachronicle.com/2026/12/12/every-public-dollar-must-improve-lives/"
-  },
-  {
-   "country": "GT",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "경찰 순찰차 540대 추가 확보",
-   "summary_ko": "과테말라 국가민간경찰(PNC)이 순찰차 540대를 추가해 운행 가능 차량이 5,183대로 늘었다. 국경, 고원지대, 남부 해안, 수도권 등에 배분된다.",
-   "source": "Infobae",
-   "url": "https://infobae.com/guatemala/2026/12/12/guatemala-sumo-540-patrullas-para-una-policia-nacional-civil-que-solo-tenia-4643-vehiculos-en-circulacion"
-  },
-  {
-   "country": "EC",
-   "date": "2026-12-12",
-   "category": "보건의료",
-   "importance": "medium",
-   "title_ko": "에콰도르 올해 뎅기 5만4천건, 사망 61명",
-   "summary_ko": "보건부 자료상 올해 뎅기 환자가 54,363건으로 전년 동기 대비 47.8% 늘었고 사망은 61명이다. 엘니뇨 영향으로 마나비·과야스에 집중됐다.",
-   "source": "Primicias",
-   "url": "https://www.primicias.ec/sociedad/dengue-ecuador-fenomeno-elnino-contagios-fallecidos-balance-diciembre2026-139308/"
-  },
-  {
-   "country": "CR",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "크루카스 광산 국민투표 12/14 의회 표결 예정",
-   "summary_ko": "의회가 12월 14일 크루카스 노천 채굴 관련 국민투표 소집을 표결한다. 57명 중 29명 찬성이 필요하며 여당은 31석이다. 통과 시 선거재판소 검토가 남는다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/costa-rica/2026/12/12/diputados-de-costa-rica-votaran-el-14-de-diciembre-la-convocatoria-a-un-referendum-sobre-la-mineria-a-cielo-abierto-en-crucitas/"
-  },
-  {
-   "country": "CO",
-   "date": "2026-12-12",
-   "category": "정세",
-   "importance": "medium",
-   "title_ko": "정부, 의회에 재정 구제법 통과 요청",
-   "summary_ko": "재무부가 피치 보고서를 이유로 12월 16일 회기 종료 전 본회의 통과를 요청했다. 법안은 위원회 1차 토론을 통과했고 하원 2차 토론이 12월 14일 시작된다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/colombia/2026/12/12/por-informe-de-fitch-ratings-gobierno-de-la-espriella-pidio-al-congreso-aprobar-la-ley-de-rescate-fiscal-para-dar-tranquilidad-a-los-mercados-financieros/"
-  },
-  {
-   "country": "CO",
-   "date": "2026-12-12",
-   "category": "보건의료",
-   "importance": "medium",
-   "title_ko": "보건감독청, EPS 직접지급 2,515억 페소 불일치 경고",
-   "summary_ko": "보건감독청이 12월분 EPS 직접지급 신청에서 2,514.52억 페소 규모의 불일치 가능성을 경고했다. 병원 대금 지급 중단은 보고되지 않았다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/colombia/2026/12/12/superintendencia-de-salud-alerto-por-posibles-inconsistencias-de-251452-millones-en-giros-de-las-eps-para-diciembre-que-pasara-con-los-pagos-a-hospitales/"
-  },
-  {
-   "country": "CL",
-   "date": "2026-12-12",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "전선 시스템으로 아타카마~비오비오 정전·침수",
-   "summary_ko": "Senapred에 따르면 아타카마에서 비오비오까지 전선 시스템으로 3만 가구 이상이 정전을 겪었고 수도권에 집중됐다. 마차리에서는 경찰관 1명이 강물에 휩쓸려 실종됐다.",
-   "source": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/12/senapred-actualiza-balance-por-sistema-frontal-de-atacama-a-bio-bio-rm-concentra-cortes-de-luz.shtml"
-  },
-  {
-   "country": "BZ",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "벨리즈시티서 하룻밤 3명 총격 사망",
-   "summary_ko": "비상사태 종료 후 2주도 안 돼 벨리즈시티에서 금요일 밤 두 건의 총격으로 3명이 숨졌다. 경찰은 동기 등 공식 발표를 하지 않았다.",
-   "source": "Breaking Belize News",
-   "url": "https://www.breakingbelizenews.com/2026/12/12/three-men-shot-dead-in-belize-city-within-minutes-days-after-police-reported-a-46-percent-drop-in-crime/"
-  },
-  {
-   "country": "BZ",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "버렐붐 강도 사건 후속 수사, 추가 체포 예상",
-   "summary_ko": "12월 5일 버렐붐 주유소 강도 사건 1주 후 경찰이 추가 체포를 예상한다고 밝혔다. 22세 버스 기사가 강도 3건으로 기소돼 구금됐고 소총 1정이 회수됐다.",
-   "source": "Breaking Belize News",
-   "url": "https://www.breakingbelizenews.com/2026/12/12/one-week-after-deadly-burrell-boom-robbery-police-expect-more-arrests/"
-  },
-  {
-   "country": "BR",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "룰라, 재정조정 개헌안(EC 143) 옹호",
-   "summary_ko": "하원이 11일 재정조정 PEC를 2차 표결로 통과시켰고 의회가 헌법개정 143호를 공포했다. 룰라는 12일 라이브 방송에서 복지 혜택은 줄이지 않겠다고 밝혔다. 총부채가 GDP 대비 늘면 지출을 최대 30% 삭감하는 내용이다.",
-   "source": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
-  },
-  {
-   "country": "BR",
-   "date": "2026-12-12",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "룰라, G20 귀국 후 신정부 장관 발표 예고",
-   "summary_ko": "룰라는 마이애미 G20 정상회의 참석 후 신정부 장관 명단을 발표하겠다고 밝혔다. 의원 개인이 아닌 정당 대표와 연대해 의회 표를 확보할 계획이다.",
-   "source": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-promete-anunciar-ministros-do-novo-governo-quando-voltar-do-g20"
-  },
-  {
-   "country": "BR",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "룰라 취임식 공연진 31팀 추가, 총 38팀",
-   "summary_ko": "정부가 1월 5일 룰라 4기 취임식 '브라질 페스티벌'에 31개 공연진을 추가 발표해 총 38팀이 확정됐다. 에스플라나다에 50만 명 운집을 예상한다.",
-   "source": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula"
-  },
-  {
-   "country": "BR",
-   "date": "2026-12-12",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "룰라, G20 참석 및 중국 등 정상회담 예정",
-   "summary_ko": "룰라 대통령이 G20 참석차 출국해 중국, 멕시코·캐나다와의 회담을 예정했다고 밝혔다. 3자 회담 의제는 통상, 국방협력, 핵심광물, 마약 대응이다.",
-   "source": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada"
-  },
-  {
-   "country": "BO",
-   "date": "2026-12-12",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "파스 대통령, 53일 봉쇄 극복 주장…예외상태 17일까지",
-   "summary_ko": "로드리고 파스 대통령은 5~6월 53일간의 도로봉쇄를 이겨냈다며 마약테러 세력이 시위를 자금 지원했다고 주장했다. IBCE는 경제손실을 30억 달러 이상으로 추산한다. 예외상태는 12월 17일까지 유효하다.",
-   "source": "El Deber",
-   "url": "https://eldeber.com.bo/pais/presidente-destaca-bolivia-vencio-53-dias-bloqueos-acusa-narcoterrorismo-financiar-medidas-presion_1797113804"
   }
  ]
 }
