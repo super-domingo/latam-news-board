@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-19T21:49:31+00:00",
+ "updated_at": "2026-12-20T21:49:37+00:00",
  "regulatory": [
+  {
+   "date": "2026-12-20",
+   "agency": "IPS",
+   "title_ko": "IPS 의료 자원봉사단, 파라과이강 범람 이재민 대피소 보건부 활동 지원",
+   "summary_ko": "IPS 의사·치과의사·영양사 자원봉사단이 아순시온 타쿰부 대피소에서 보건부의 이재민 진료를 지원했다. 파라과이강 수위 상승으로 약 1,138가구가 군 시설에 대피 중이다(검색 스니펫 기반).",
+   "importance": "low",
+   "url": "https://portal.ips.gov.py/sistemas/ipsportal/noticia.php?cod=5084"
+  },
+  {
+   "date": "2026-12-17",
+   "agency": "IPS",
+   "title_ko": "IPS, 폭풍 피해 행정·보건 조치 승인했으나 침수 서비스 이전 계획은 미정",
+   "summary_ko": "IPS 이사회가 12/8 폭풍 이후 행정·보건 조치 패키지를 승인했지만, 물에 잠긴 의료 서비스를 어떻게 이전·유지할지는 아직 정하지 못했다고 ABC가 보도했다. 30일 국가비상사태 하에서 진행 중이다(검색 스니펫 기반).",
+   "importance": "medium",
+   "url": "https://www.abc.com.py/nacionales/2026/12/17/ips-aprueba-permisos-por-temporal-pero-sigue-sin-plan-para-servicios-inundados/"
+  },
+  {
+   "date": "2026-12-17",
+   "agency": "MSPBS",
+   "title_ko": "상원, 보건부·IPS에 의약품 재고 실시간 공개 의무(법 6794/2021) 미이행 추궁",
+   "summary_ko": "파라과이 상원이 보건부와 IPS가 법 6794/2021이 요구하는 의약품 재고의 실시간 공개를 이행하지 않는 이유를 설명하라고 요구했다(검색 스니펫 기반).",
+   "importance": "low",
+   "url": "https://www.abc.com.py/politica/2026/12/17/senado-cuestiona-a-salud-y-al-ips-porque-no-publican-en-tiempo-real-su-stock-de-medicamentos/"
+  },
   {
    "date": "2026-12-14",
    "agency": "IPS",
