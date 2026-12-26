@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T21:48:48+00:00",
+ "updated_at": "2026-12-26T21:49:51+00:00",
  "regulatory": [
   {
    "date": "2026-12-23",
@@ -16,6 +16,14 @@
    "summary_ko": "홍수로 아순시온 가족보건소(USF) 거의 절반이 물에 잠기고 최소 12곳이 대피했다. 보건부는 아순시온 대피소에 고정 보건 진료소 4곳을 열었다(검색 스니펫 기반).",
    "importance": "medium",
    "url": "https://www.abc.com.py/nacionales/2026/12/23/casi-la-mitad-de-las-unidades-de-salud-familiar-de-asuncion-estan-bajo-agua/"
+  },
+  {
+   "date": "2026-12-22",
+   "agency": "MSPBS",
+   "title_ko": "PAHO, 파라과이 홍수 대응 보건 과제 제시…34,314가구 피해·진료 17,261건",
+   "summary_ko": "PAHO/WHO는 12월 20일 기준 보건부가 16개 지역 49개 군에서 34,314가구 피해와 17,261건의 진료를 집계했고, 대피 가구 11,788가구가 주로 아순시온과 프레시덴테 아예스에 있다고 밝혔다. 보건부는 100만 리터 이상 식수를 배포하고 대피소에 고정 진료소 4곳을 열었으며, 정신건강·심리사회 지원 필요성이 지적됐다(검색 스니펫 기반).",
+   "importance": "medium",
+   "url": "https://www.paho.org/es/noticias/22-12-2026-paraguay-emergencia-por-inundaciones-plantea-importantes-desafios-para-salud"
   },
   {
    "date": "2026-12-21",
@@ -40,6 +48,14 @@
    "summary_ko": "보건부가 홍수 이재민 대피소에서 구충과 의료 지원을 진행했고 식수 100만 리터 이상을 배급했다(검색 스니펫 기반).",
    "importance": "low",
    "url": "https://www.lanacion.com.py/pais/2026/12/20/realizan-desparasitacion-y-atencion-medica-en-albergue-de-damnificados/"
+  },
+  {
+   "date": "2026-12-20",
+   "agency": "DNCP",
+   "title_ko": "DNCP 기록상 12/14~20주 최다 낙찰 기관은 보건부(MSPBS)",
+   "summary_ko": "국가조달청(DNCP) 기록 기준 12월 14~20일 주간 공공조달 낙찰 총액 1위 기관이 보건복지부(MSPBS)로 집계됐다. 금액은 스니펫에서 확인되지 않았다(검색 스니펫 기반).",
+   "importance": "low",
+   "url": "https://5dias.com.py/article/top-convocantes-con-mayor-monto-adjudicado--semana-del-14-al-20-de-diciembre-de-2026"
   },
   {
    "date": "2026-12-17",
