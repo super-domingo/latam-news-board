@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:48:53+00:00",
+ "updated_at": "2026-12-28T21:48:38+00:00",
  "regulatory": [
   {
    "date": "2026-12-23",
@@ -18,6 +18,14 @@
    "url": "https://www.abc.com.py/nacionales/2026/12/23/casi-la-mitad-de-las-unidades-de-salud-familiar-de-asuncion-estan-bajo-agua/"
   },
   {
+   "date": "2026-12-23",
+   "agency": "DINAVISA",
+   "title_ko": "DINAVISA, 미등록 티르제파타이드·보툴리눔 주사제에 중대 위험(A등급) 경보 13/2026",
+   "summary_ko": "DINAVISA가 경보 13/2026으로 미등록 주사제(티르제파타이드, 보툴리눔 독소 표기 제품 등)를 A등급(중대 위험)으로 분류하고 구매·사용 금지를 권고했다. 일부는 2~8℃ 보관 제품이며 시우다드델에스테 약국에서 적발됐다는 보도가 있다(검색 스니펫 기반).",
+   "importance": "medium",
+   "url": "https://www.rdn.com.py/2026/12/23/dinavisa-alerta-por-riesgo-grave-de-tirzepatida-y-otros-inyectables-sin-registro"
+  },
+  {
    "date": "2026-12-22",
    "agency": "MSPBS",
    "title_ko": "PAHO, 파라과이 홍수 대응 보건 과제 제시…34,314가구 피해·진료 17,261건",
@@ -32,6 +40,14 @@
    "summary_ko": "파라과이강 범람에 따른 고립과 의약품·자원 부족이 IPS 환자들에게 타격을 주고 있다고 ABC가 보도했다(검색 스니펫 기반).",
    "importance": "low",
    "url": "https://www.abc.com.py/nacionales/2026/12/21/aislamiento-por-crecidas-y-carencias-golpean-a-pacientes-del-ips/"
+  },
+  {
+   "date": "2026-12-21",
+   "agency": "MSPBS",
+   "title_ko": "보건부, 홍수 대피소에서 뎅기·황열·파상풍 예방접종 시작",
+   "summary_ko": "파라과이 보건부 접종팀이 대피소에서 뎅기, 황열, 파상풍 접종을 시작했다. 대피소 피부 곰팡이 질환, 호흡기 질환, 설사병이 주로 보고되며 12/20까지 진료 20,347건이 집계됐다(검색 스니펫 기반).",
+   "importance": "low",
+   "url": "https://www.abc.com.py/nacionales/2026/12/21/inundaciones-en-paraguay-el-desafio-de-vacunar-en-los-albergues/"
   },
   {
    "date": "2026-12-20",
@@ -120,14 +136,6 @@
    "summary_ko": "DINAVISA가 WHO 통보를 받아 미등록 위조 오므니트로프 15mg/1.5mL(소마트로핀) 1개 단위에 대해 A등급 보건경보를 발령했다. 독일어 라벨이 붙은 제품으로 파라과이에서 구매된 것으로 추정되며, 전문가·약국·유통업체에 조제·투여 금지와 신고를 요청했다. 5mg·10mg 등록 제품은 경보 대상이 아니다. 검색 요약 기준이며 본문은 확인하지 못했다.",
    "importance": "high",
    "url": "https://www.abc.com.py/nacionales/2026/12/04/dinavisa-emite-alerta-sanitaria-por-medicamento-hormonal-falsificado/"
-  },
-  {
-   "date": "2026-11-29",
-   "agency": "IPS",
-   "title_ko": "IPS 중앙병원 실태 보도…의약품·시설 부족 지속",
-   "summary_ko": "ABC 콜로르가 IPS 중앙병원의 열악한 운영 실태를 보도했다. 같은 시기 이식환자 등이 의약품·소모품 부족에 항의하는 등 IPS 내부 약국의 재고 부족이 이어지고 있다. 검색 요약 기준이며 기사 본문은 확인하지 못했다.",
-   "importance": "medium",
-   "url": "https://abc.com.py/nacionales/2026/11/29/hospital-central-del-ips-la-cruda-realidad-detras-de-sus-paredes"
   }
  ]
 }
