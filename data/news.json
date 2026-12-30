@@ -1,6 +1,146 @@
 {
- "updated_at": "2026-12-29T21:48:24+00:00",
+ "updated_at": "2026-12-30T21:49:05+00:00",
  "items": [
+  {
+   "country": "VE",
+   "date": "2026-12-30",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "베네수엘라, 마두로 체포 1년 후 대외 개방·경제 과제",
+   "summary_ko": "마두로 체포 1년을 맞아 베네수엘라가 세계에 다시 문을 열었으나 경제 과제가 남아 있다는 EFE 분석이다. 정부는 석유·전력 부문을 민간·외국 자본에 개방했지만 선거 일정은 아직 없다.",
+   "source": "Infobae/EFE",
+   "url": "https://www.infobae.com/america/agencias/2026/12/30/venezuela-reabierta-al-mundo-y-retos-economicos-tras-un-ano-de-la-captura-de-maduro/"
+  },
+  {
+   "country": "UY",
+   "date": "2026-12-30",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "우루과이 정부, 1월 연료 가격 동결",
+   "summary_ko": "우루과이 행정부가 2027년 1월 연료 가격을 동결했다(슈퍼 휘발유 87.01페소, 가스오일 50S 62.79페소, LPG kg당 93.56페소). 중동 위기 속 가격 완충 정책을 이어가며 휘발유·경유는 3개월 연속 동결이다.",
+   "source": "Subrayado",
+   "url": "https://www.subrayado.com.uy/gobierno-resolvio-mantener-los-precios-los-combustibles-el-mes-enero-n1027300"
+  },
+  {
+   "country": "SR",
+   "date": "2026-12-30",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "수리남 사회부 장관, 무단결근 공무원 600명 급여 동결 경고",
+   "summary_ko": "Pokie 사회·주택부 장관이 출근하지 않고 급여만 받는 공무원 600여 명의 급여를 막겠다고 경고했다. 부처 직원 2천여 명 중 상당수가 미출근이며 인사법 틀 안에서 조치를 검토 중이다.",
+   "source": "Suriname Herald",
+   "url": "https://www.srherald.com/suriname/2026/12/30/pokie-dreigt-salaris-ruim-600-afwezige-sozavo-ambtenaren-te-blokkeren/"
+  },
+  {
+   "country": "PY",
+   "date": "2026-12-30",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "파라과이 정부, 대피 거부 가정 아동은 법원이 대피 명령 가능…알베르디 적색경보",
+   "summary_ko": "파라과이 정부가 12월 30일 대피를 거부하는 보호자의 미성년자에 대해 사법부가 대피소 이송을 명령할 수 있다고 경고했다. 국가비상위원회(Cecam) 최신 집계는 피해 5만898가구(약 25만 명), 대피민 5.4만 명 이상, 사망 28~33명(출처별 상이)이며 알베르디는 적색경보다(검색 스니펫 기반).",
+   "source": "Unitel(AFP)",
+   "url": "https://unitel.bo/noticias/agencias/paraguay-advierte-que-la-justicia-puede-ordenar-evacuar-a-menores-por-inundaciones-KN25825816"
+  },
+  {
+   "country": "PE",
+   "date": "2026-12-30",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "페루 의회의장, 엘니뇨 위기 중 장관 소환 자제 촉구",
+   "summary_ko": "미겔 토레스 의회의장은 엘니뇨 위기 속에서 갈라레타 내각 장관들을 소환하면 행정부의 대응 역량이 줄 수 있다며 소환 자제를 촉구했다.",
+   "source": "Gestión",
+   "url": "https://gestion.pe/peru/politica/congreso-miguel-torres-insta-a-no-distraer-ministros-ante-crisis-por-fenomeno-el-nino-noticia/"
+  },
+  {
+   "country": "PA",
+   "date": "2026-12-30",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "물리노, 트럼프의 '운하 1달러' 발언 정정",
+   "summary_ko": "물리노 대통령이 파나마가 운하를 1달러에 얻은 것이 아니라 협상을 통해 확보했다고 트럼프 대통령의 발언을 바로잡았다. 파나마 내 반응은 대체로 호의적이었다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/america/agencias/2026/12/30/mulino-corrige-a-trump-no-lograron-el-canal-de-panama-pagando-1-dolar-sino-negociando/"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-30",
+   "category": "보건의료",
+   "importance": "medium",
+   "title_ko": "보편의료서비스, 2027.1.1 24개 주 시행 발표",
+   "summary_ko": "멕시코 정부가 12/30 아침 브리핑에서 보편의료서비스(SUS)를 2027년 1월 1일부터 IMSS-Bienestar 운영 24개 주에서 시작한다고 밝혔다. 공공병원 약 1,000곳에서 가입 여부와 무관하게 응급진료를 제공하고, 1월 4일부터 1차 진료소 1,315곳을 운영한다. 예산과 추가 인력 규모는 공개되지 않았다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/mexico/2026/12/30/servicio-universal-de-salud-arranca-el-1-de-enero-de-2027-en-24-estados-consultorios-atenderan-urgencias/"
+  },
+  {
+   "country": "CR",
+   "date": "2026-12-30",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "코스타리카 사법부 \"2027년은 쉽지 않을 것\"",
+   "summary_ko": "파트리시아 바르가스 대법원장이 조직범죄, 예산 제약, 갈등 구도 때문에 2027년이 쉽지 않을 것이라고 경고했다. 정부와 사법부 간 긴장이 이어지는 상황이다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/costa-rica/2026/12/30/poder-judicial-de-costa-rica-advierte-que-2027-no-sera-un-ano-facil-por-el-crimen-organizado-las-restricciones-presupuestarias-y-la-confrontacion/"
+  },
+  {
+   "country": "CR",
+   "date": "2026-12-30",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "코스타리카, DEA와 공조해 코카인 페이스트 467kg 적발",
+   "summary_ko": "공공안전부와 DEA가 푼타레나스 인근 해상에서 어선을 나포해 코카인 페이스트 467kg을 압수하고 코스타리카인 4명을 체포했다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/costa-rica/2026/12/30/seguridad-publica-y-la-dea-interceptan-un-barco-pesquero-con-467-kilos-de-pasta-base-de-cocaina-y-detienen-a-cuatro-costarricenses/"
+  },
+  {
+   "country": "CO",
+   "date": "2026-12-30",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "콜롬비아 정부, 살인·학살 감소 발표했으나 납치·테러 증가",
+   "summary_ko": "데 라 에스피넬라 정부는 취임 후 5개월간 살인과 학살이 줄었다고 밝혔다. 다만 납치와 테러 등 다른 범죄는 급증한 것으로 나타났다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/30/gobierno-de-abelardo-de-la-espriella-anuncio-que-redujo-homicidios-y-masacres-en-sus-primeros-cinco-meses-pero-otros-delitos-se-dispararon/"
+  },
+  {
+   "country": "CO",
+   "date": "2026-12-30",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "콜롬비아 ELN 지도부, 쿠바 떠나 베네수엘라 야영지에 있을 가능성",
+   "summary_ko": "데 라 에스피넬라 대통령이 체포를 요구한 ELN 지도부가 쿠바를 떠나 베네수엘라 캠프에 있는 것으로 보인다는 보도가 나왔다. 아직 확인되지 않은 내용이다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/30/cabecillas-del-eln-que-abelardo-de-la-espriella-pidio-capturar-habria-abandonado-cuba-estarian-en-campamentos-en-venezuela/"
+  },
+  {
+   "country": "CL",
+   "date": "2026-12-30",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "칠레 카스트 대통령, 시위 중 경찰 공격자 엄벌 예고",
+   "summary_ko": "카스트 대통령은 시위에서 카라비네로스를 공격하는 이들을 법의 엄정함으로 추적하겠다고 밝혔다. 의회에 나인-레타말 2.0법, 반바리케이드법, 반복면법 처리를 요청했다.",
+   "source": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/30/kast-advierte-que-perseguira-con-todo-el-rigor-de-la-ley-a-quienes-ataquen-a-carabineros-en-marchas.shtml"
+  },
+  {
+   "country": "BR",
+   "date": "2026-12-30",
+   "category": "정치·사회",
+   "importance": "medium",
+   "title_ko": "모라이스, 보우소나루 형량 감경법 적용 거부",
+   "summary_ko": "STF 모라이스 대법관이 '도시메트리아법'을 보우소나루에 적용하지 않아 형량 27년 3개월을 유지했다. 범죄조직 수괴로 유죄를 받아 군중 감경 대상이 아니라는 판단이며, 쿠데타 모의 가담 측근에게도 같은 논리를 적용했다.",
+   "source": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro"
+  },
+  {
+   "country": "AR",
+   "date": "2026-12-30",
+   "category": "보건의료",
+   "importance": "low",
+   "title_ko": "내년 1월 민영 의료보험(프리파가) 1.77~2.95% 인상",
+   "summary_ko": "아르헨티나 민영 의료보험사들이 1월부터 월 회비를 1.77~2.95% 올린다고 보건서비스감독청에 통보했다. 11월 대법원이 물가연동 상한을 무효화해 업체별로 인상률이 다르다.",
+   "source": "Infobae",
+   "url": "https://infobae.com/economia/2026/12/30/alquileres-transporte-prepagas-y-tarifas-uno-por-uno-todos-los-aumentos-confirmados-para-enero-de-2027"
+  },
   {
    "country": "VE",
    "date": "2026-12-29",
@@ -32,6 +172,16 @@
    "url": "https://www.srherald.com/suriname/2026/12/29/suriname-bereidt-evacuatie-studenten-uit-cuba-voor-na-luchtaanvallen/"
   },
   {
+   "country": "SR",
+   "date": "2026-12-29",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "수리남 교통부 장관, 버스 일반보조금 폐지·대상 지원 추진",
+   "summary_ko": "Landveld 교통통신관광부 장관이 일반 버스 보조금을 학생·연금생활자 등 대상별 직접 지원으로 바꾸고 싶다고 밝혔다. 버스 운행 디지털화와 경찰 단속 권한 확대, 노선 허가 취소 기준 마련도 추진한다.",
+   "source": "Suriname Herald",
+   "url": "https://www.srherald.com/suriname/2026/12/29/landveld-wil-af-van-algemene-bussubsidie-en-reizigers-rechtstreeks-ondersteunen/"
+  },
+  {
    "country": "PY",
    "date": "2026-12-29",
    "category": "정세",
@@ -50,6 +200,16 @@
    "summary_ko": "중국에서 MERS 3건이 보고된 뒤 파나마 보건부는 전국 역학감시 체계를 유지하고 있다. 보건부는 기본 위생 수칙과 호흡기 증상 시 마스크 착용을 권고했다.",
    "source": "Infobae",
    "url": "https://infobae.com/panama/2026/12/29/panama-mantiene-vigilancia-por-mers-luego-de-tres-casos-en-china"
+  },
+  {
+   "country": "NI",
+   "date": "2026-12-29",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "오르테가·무리요, 미국 앞에서 수위 낮춰",
+   "summary_ko": "미국의 쿠바 공격 이후 오르테가·무리요 정권이 대미 발언 수위를 낮췄다고 인포바이가 보도했다. 미국이 동맹국들을 압박하는 가운데 니카라과 정권의 대외 기조 변화로 해석된다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/nicaragua/2026/12/29/ortega-y-murillo-bajan-el-tono-frente-a-washington-mientras-estados-unidos-golpea-a-sus-aliados/"
   },
   {
    "country": "MX",
@@ -82,6 +242,16 @@
    "url": "https://kaieteurnewsonline.com/2026/12/29/four-bids-submitted-for-completion-of-ogle-paediatric-and-maternity-hospital"
   },
   {
+   "country": "GY",
+   "date": "2026-12-29",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "가이아나 대통령, 미국의 쿠바 공습 후 자제 촉구",
+   "summary_ko": "알리 대통령은 미국의 쿠바 군사 공격 이후 자제와 국제법 존중, 대화를 촉구했다. 가이아나는 외교적 노력을 지원할 준비가 되어 있다고 밝혔다.",
+   "source": "Guyana Chronicle",
+   "url": "https://guyanachronicle.com/2026/12/29/president-ali-calls-for-restraint-respect-for-rule-of-law-dialogue-after-military-strikes-on-cuba-2/"
+  },
+  {
    "country": "GT",
    "date": "2026-12-29",
    "category": "정세",
@@ -102,6 +272,26 @@
    "url": "https://breakingbelizenews.com/2026/12/29/prime-minister-says-2027-will-bring-new-chapter-commits-doubling-intensity-to-make-life-more-affordable"
   },
   {
+   "country": "BZ",
+   "date": "2026-12-29",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "벨리즈시티 경찰, 총기 2정·탄약 30발 추가 압수",
+   "summary_ko": "벨리즈 경찰 폭력예방단속팀(VPET)이 12/29 벨리즈시티에서 총기 2정과 탄약 30발을 추가로 압수했다고 밝혔다. 최근 갱 폭력 증가로 경찰이 단속을 강화하는 가운데 나온 후속 성과다.",
+   "source": "Love FM",
+   "url": "https://lovefm.com/police-recover-two-more-firearms-and-30-rounds-of-ammunition-in-belize-city"
+  },
+  {
+   "country": "BO",
+   "date": "2026-12-29",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "볼리비아 정부, 휘발유 가격 인상 배제·수요 초과 보고",
+   "summary_ko": "볼리비아 정부 대변인은 휘발유 가격을 리터당 6.96볼리비아노로 유지하고 단기 인상은 없다고 밝혔다. 일부 지역에서 17~20%의 초과 수요가 있으며 물류 문제 때문이라고 설명했다.",
+   "source": "Opinión",
+   "url": "https://www.opinion.com.bo/pais/gobierno-descarta-subir-precio-gasolina-reporta-sobredemanda-20/202612291253381001191.html"
+  },
+  {
    "country": "AR",
    "date": "2026-12-29",
    "category": "정세",
@@ -110,6 +300,26 @@
    "summary_ko": "엔소(El Niño)발 홍수로 포르모사 등 6개 주에서 2만여 명이 대피했다. 클로린다에서 파라과이강 수위가 1982/83년 기록을 넘었고 정부가 인력·보트를 투입했다.",
    "source": "Infobae",
    "url": "https://www.infobae.com/sociedad/2026/12/29/el-impacto-de-el-nino-ya-hay-mas-de-20000-personas-evacuadas-por-las-inundaciones/"
+  },
+  {
+   "country": "VE",
+   "date": "2026-12-28",
+   "category": "정세",
+   "importance": "low",
+   "title_ko": "베네수엘라 전력공사, 직원 2만 명 이탈로 인력난",
+   "summary_ko": "베네수엘라 전력공사에서 노동자 2만 명이 떠나 인적 자본 위기가 발생했다는 지적이 나왔다. 전력 부문 개혁이 진행되는 가운데 나온 우려다.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/28/venezuela-senalan-crisis-de-capital-humano-en-la-corporacion-electrica-por-salida-de-20-mil-trabajadores/"
+  },
+  {
+   "country": "UY",
+   "date": "2026-12-28",
+   "category": "정세",
+   "importance": "medium",
+   "title_ko": "우루과이, 미국의 쿠바 공격 규탄·긴장 완화 촉구",
+   "summary_ko": "우루과이 외교부가 미국의 쿠바 군사 공격을 국제법 위반으로 규탄하고 긴장 완화와 외교적 대화를 촉구했다. 코세 부통령도 반대 입장을 밝혔다.",
+   "source": "Subrayado",
+   "url": "https://www.subrayado.com.uy/uruguay-rechazo-el-ataque-estados-unidos-contra-cuba-y-pidio-desescalar-las-tensiones-n1027031"
   },
   {
    "country": "SV",
@@ -222,6 +432,16 @@
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/28/los-bronces-mas-niega-que-gobierno-haya-llegado-tarde-y-elizalde-pide-actuar-de-buena-fe.shtml"
   },
   {
+   "country": "CL",
+   "date": "2026-12-28",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "칠레 카스트, 군경 사면 공약 여전히 일정 없어",
+   "summary_ko": "카스트 정부가 약속한 군·경 인사 사면이 아직 날짜 없이 지연되면서 우파 지지층의 인내심이 한계에 이르고 있다고 BioBio가 보도했다.",
+   "source": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/28/la-promesa-pendiente-de-kast-que-agota-la-paciencia-de-la-derecha-indultos-siguen-sin-fecha.shtml"
+  },
+  {
    "country": "BR",
    "date": "2026-12-28",
    "category": "보건의료",
@@ -260,6 +480,16 @@
    "summary_ko": "보건부 장관이 12월 28일 폭우 및 매개체 감염병으로 전국에서 19명이 사망했다고 밝혔다. 뎅기·지카·렙토스피라증 경보가 발령됐고 피해 지역에 의약품과 비상 배낭이 공급됐다.",
    "source": "La Razón",
    "url": "https://larazon.bo/sociedad/2026/12/28/gobierno-confirma-19-muertes-por-lluvias-y-alerta-por-dengue-zika-y-leptospirosis/"
+  },
+  {
+   "country": "BO",
+   "date": "2026-12-28",
+   "category": "정치·사회",
+   "importance": "low",
+   "title_ko": "볼리비아 정부, 휘발유 가격 논의 없다며 진정 호소",
+   "summary_ko": "볼리비아 정부는 휘발유 가격 인상 우려에 대해 해당 사안을 논의조차 하지 않았다며 침착을 당부했다. 연료 보조금 폐지와 운송업계 갈등이 이어지는 가운데 나온 발언이다.",
+   "source": "Opinión",
+   "url": "https://www.opinion.com.bo/pais/gobierno-pide-tranquilidad-precio-gasolina-hemos-tocado-ni-siquiera-tema/202612281645071001159.html"
   },
   {
    "country": "AR",
@@ -832,304 +1062,14 @@
    "url": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/"
   },
   {
-   "country": "UY",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "우루과이 정부, 치안 야권 합의 모색·국방 역할 확대 검토",
-   "summary_ko": "살인 증가에 따라 정부가 다당 치안 합의를 위해 야권을 다시 부르고 국방부 역할 확대를 검토 중이다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/america/america-latina/2026/12/24/gobierno-uruguayo-busca-acordar-con-la-oposicion-y-estudia-ampliar-el-rol-de-defensa-ante-el-aumento-de-homicidios/"
-  },
-  {
-   "country": "UY",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "오르시 대통령, 연말 성과 영상…치안이 최대 우려 인정",
-   "summary_ko": "오르시 대통령이 2026년 성과를 정리한 영상에서 상반기 빈곤층 약 9.5만 명 감소, 실업률 하락 등을 언급했다. 치안이 가장 큰 국민적 우려 중 하나라고 인정했다.",
-   "source": "la diaria",
-   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/orsi-repaso-logros-del-gobierno-en-este-ano-y-reconocio-que-falta-trabajar-por-la-gente-que-esta-esperando-que-las-cosas-cambien/"
-  },
-  {
-   "country": "UY",
-   "date": "2026-12-24",
+   "country": "AR",
+   "date": "2026-12-25",
    "category": "정세",
    "importance": "low",
-   "title_ko": "경제학자들 \"2026 우루과이 경제정책은 실용적\"",
-   "summary_ko": "CPA Ferrere의 경제학자들은 오도네 경제팀이 정해진 이념 없이 균형을 추구하는 실용적 접근을 했다고 평가했다. 미국 관세 속에서도 실질임금 상승이 빈곤 감소에 긍정적이라고 봤고, 내년 전망은 엇갈렸다.",
-   "source": "la diaria",
-   "url": "https://ladiaria.com.uy/economia/articulo/2026/12/el-gobierno-tuvo-un-enfoque-pragmatico-en-la-politica-economica-de-2026-afirman-economistas/"
-  },
-  {
-   "country": "SV",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "엘살바도르 의회, 올해 마지막 회기서 대통령실 예산 증액",
-   "summary_ko": "의회가 올해 마지막 본회의에서 대통령실에 300만 달러를 추가 배정했다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/el-salvador/2026/12/24/organo-legislativo-de-el-salvador-inyecto-usd-3-millones-extra-para-la-presidencia-en-la-ultima-sesion-del-ano/"
-  },
-  {
-   "country": "SV",
-   "date": "2026-12-24",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "엘살바도르, 20년 사용 버스 운행 1년 연장",
-   "summary_ko": "의회는 사용연한 20년에 달한 버스의 운행을 1년 더 허용했다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/el-salvador/2026/12/24/el-salvador-extiende-un-ano-la-operacion-de-autobuses-con-20-anos-de-uso/"
-  },
-  {
-   "country": "SR",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "EBS 사장 브룬스윅 구금 위법 판정, 검찰 항소",
-   "summary_ko": "국영전력회사 EBS 레오 브룬스윅 사장이 갈색심재목 전신주 3,311개 실종 수사로 12/21 구금됐으나 예심판사가 구금이 위법이라 판단했다. 검찰(OM)이 12/24 항소해 당분간 구금이 이어진다.",
-   "source": "Suriname Herald",
-   "url": "https://www.srherald.com/suriname/2026/12/24/om-tekent-beroep-aan-tegen-vrijlating-leo-brunswijk-blijft-voorlopig-vastzitten/"
-  },
-  {
-   "country": "SR",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "법무장관 \"수갑 찬 용의자 폭행 정당화 못해\"",
-   "summary_ko": "델라노 란드브레흐트 법무장관이 체포 과정의 경찰 폭력 민원과 관련해 수갑 찬 용의자에 대한 폭력은 어떤 지침으로도 정당화되지 않는다고 밝혔다. 경찰 고객서비스 개선과 외부 전문가 검토도 촉구했다.",
-   "source": "Suriname Herald",
-   "url": "https://www.srherald.com/suriname/2026/12/24/landvreugd-geen-rechtvaardiging-voor-politiegeweld-tegen-geboeide-verdachten/"
-  },
-  {
-   "country": "SR",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "체불 아동수당 12월 말 지급 목표",
-   "summary_ko": "사회복지주택부(Sozavo)가 아직 지급받지 못한 지역을 대상으로 체불 일반아동수당(AKB)을 12월 말 지급할 계획이다. 재무부의 자금 집행이 남았고 2026년분은 2027년에 지급된다.",
-   "source": "Suriname Herald",
-   "url": "https://www.srherald.com/suriname/2026/12/24/achterstallige-kinderbijslag-moet-eind-december-worden-uitbetaald/"
-  },
-  {
-   "country": "PE",
-   "date": "2026-12-24",
-   "category": "정세",
-   "importance": "medium",
-   "title_ko": "피우라·툼베스 엘니뇨 호우, 세나미 적색경보",
-   "summary_ko": "세나미가 12월 23~25일 중남부 해안에 적색경보를 발령했다. 피우라에서는 12월 누적 강수가 443.9mm에 달했고 Canal N은 1만 4천 가구 이상이 피해를 입었다고 전했다.",
-   "source": "El Comercio",
-   "url": "https://elcomercio.pe/peru/lluvias-en-peru-en-vivo-pronosticos-del-senamhi-hoy-alerta-roja-en-tumbes-piura-y-lambayeque-y-zonas-afectadas-emergencia-reportes-coen-indeci-regiones-lbposting-noticia"
-  },
-  {
-   "country": "PE",
-   "date": "2026-12-24",
-   "category": "보건의료",
-   "importance": "medium",
-   "title_ko": "리마·카야오 뎅기 백신 접종 개시, 지연 발생",
-   "summary_ko": "12월 24일 리마·카야오에서 6~20세 대상 뎅기 무료 접종이 시작됐으나 대기 행렬과 인력 부족이 나타났다. 보건부는 개선 필요를 인정하고 우선 줄과 간호인력 확충을 약속했다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/peru/2026/12/24/vacunacion-contra-el-dengue-empezo-con-demoras-y-falta-de-personal-minsa-admite-aspectos-a-corregir/"
-  },
-  {
-   "country": "NI",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "정권, 마르빈 기옌 수사 니카라과 입국 거부",
-   "summary_ko": "오르테가·무리요 정권이 수사 마르빈 기옌 아마야의 니카라과 입국을 거부했다고 인포바에가 보도했다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/nicaragua/2026/12/24/el-gobierno-de-ortega-y-murillo-niega-el-ingreso-a-nicaragua-al-fraile-marvin-guillen-amaya/"
-  },
-  {
-   "country": "NI",
-   "date": "2026-12-24",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "오르테가, 45일 공백 뒤 성탄 메시지 서명",
-   "summary_ko": "다니엘 오르테가가 45일간 공개석상에 나타나지 않은 뒤 성탄 메시지에 서명했고, 낭독은 로사리오 무리요가 맡았다. 오르테가의 건강 상태에 대해 정부는 공식 설명이 없다.",
-   "source": "Infobae(EFE)",
-   "url": "https://www.infobae.com/america/agencias/2026/12/24/daniel-ortega-firma-mensaje-navideno-tras-45-dias-sin-aparecer-en-publico/"
-  },
-  {
-   "country": "HN",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "아스푸라 정부 \"목표 미달 고위직 추가 경질 가능\"",
-   "summary_ko": "아스푸라 정부가 성과 평가 결과에 따라 목표를 달성하지 못한 장관·고위 공직자를 추가로 교체할 수 있다고 경고했다. 앞서 5월과 10월에도 평가 미통과 공직자들이 해임된 바 있다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/honduras/2026/12/24/gobierno-de-nasry-asfura-advierte-mas-despidos-funcionarios-que-no-cumplan-las-metas-podrian-salir-del-gabinete/"
-  },
-  {
-   "country": "HN",
-   "date": "2026-12-24",
-   "category": "보건의료",
-   "importance": "low",
-   "title_ko": "온두라스 성탄절 폭죽 화상 17명",
-   "summary_ko": "성탄 전야 산페드로술라 공립병원에서 폭죽 관련 화상 환자 17명이 치료받았다. 마리오 카타리노 리바스 병원에서 가장 많이 접수됐고 7명이 미성년자다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/honduras/2026/12/25/navidad-deja-17-personas-quemadas-por-polvora-en-honduras/"
-  },
-  {
-   "country": "GY",
-   "date": "2026-12-24",
-   "category": "보건의료",
-   "importance": "medium",
-   "title_ko": "뉴암스테르담 병원 완공 입찰에 5개사 응찰",
-   "summary_ko": "VAMED 계약 해지 후 낸 입찰에 중국 CAMC(약 1.26억 달러) 등 5개사가 응찰했다. 최저가는 CAMC, 최고가는 현지 Caribbean Green(약 2.34억 달러)이다. VAMED는 반발하며 ICC 중재가 진행 중이다.",
-   "source": "Kaieteur News",
-   "url": "https://kaieteurnewsonline.com/2026/12/24/guyanese-uk-and-chinese-contractors-enter-race-to-complete-new-amsterdam-hospital/"
-  },
-  {
-   "country": "GY",
-   "date": "2026-12-24",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "가이아나 정부, 채소값 급등에 중간상 배제 추진",
-   "summary_ko": "정부가 채소 가격 급등에 대응해 중간 유통상을 배제하고 전 지역에 상설 농산물 시장을 설치하는 방안을 추진한다. 운영은 가이아나마케팅공사(GMC)가 맡는다.",
-   "source": "Kaieteur News",
-   "url": "https://kaieteurnewsonline.com/2026/12/24/govt-moves-to-cut-out-middlemen-as-greens-prices-soar/"
-  },
-  {
-   "country": "CR",
-   "date": "2026-12-24",
-   "category": "보건의료",
-   "importance": "medium",
-   "title_ko": "의약품 최고가격제 시행일(MEIC)",
-   "summary_ko": "행정령 45934-MEIC에 따른 517개 의약품 최고가격제가 12월 24일부터 적용된다고 보도됐다. 상한제이며 최대 6개월 유효하다. 시행 후 점검 결과는 아직 확인되지 않았다.",
-   "source": "Diario Extra",
-   "url": "https://www.diarioextra.com/noticia/medicamentos-seran-mas-baratos-asi-puede-verificar-el-precio/"
-  },
-  {
-   "country": "CR",
-   "date": "2026-12-24",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "코스타리카 비상위, 4개 지역 녹색경보 발령",
-   "summary_ko": "국가비상위원회가 강풍·고조에 대비해 4개 지역에 녹색경보를 발령했다. 태평양 연안 조위는 24~28일 평년 이상, 26일 정점이 예상된다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/costa-rica/2026/12/24/la-comision-nacional-de-emergencias-de-costa-rica-declara-alerta-verde-en-cuatro-regiones-por-vientos-y-mareas/"
-  },
-  {
-   "country": "CR",
-   "date": "2026-12-24",
-   "category": "보건의료",
-   "importance": "medium",
-   "title_ko": "코스타리카, 의약품 최고가격 규제 12/24 발효",
-   "summary_ko": "라 나시온 보도에 따르면 12월 24일부터 의약품 356종(성분·함량 기준)에 대한 유통 단계별 최고가격 규제가 시행된다. 대통령실·MEIC 시행령에 따른 것이며, 약국 가격 확인 방법도 안내됐다.",
+   "title_ko": "밀레이, 연말 메시지서 인플레 종식 임박 주장",
+   "summary_ko": "밀레이 대통령이 12월 25일 인플레이션이 '피할 수 없는 끝'에 다가가고 있다며 2027년에도 현 경제 노선을 재확인하자고 촉구했다.",
    "source": "La Nación",
-   "url": "https://www.nacion.com/el-pais/este-24-de-diciembre-entra-en-vigor-regulacion-de/MSXYVTLBRRHRPGYZO2HXE7CSFE/story/"
-  },
-  {
-   "country": "CO",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "검찰, 페트로 전 대통령 발언 건 수사 착수",
-   "summary_ko": "검찰이 11월 칼리에서 페트로 전 대통령이 델라에스피에야 정부의 정통성을 문제 삼은 발언과 관련해 수사를 시작했다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/colombia/2026/12/24/fiscalia-abrio-investigacion-contra-gustavo-petro-por-declaraciones-sobre-abelardo-de-la-espriella-en-cali/"
-  },
-  {
-   "country": "CL",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "안글로 CEO, 검찰 진술 후 칠레 떠나",
-   "summary_ko": "안글로아메리칸 글로벌 CEO가 메트로폴리타나 동부 검찰에서 약 4시간 진술한 뒤 칠레를 떠났다. 검찰 조치에 본사가 불쾌감을 보였다고 보도됐다.",
-   "source": "Emol",
-   "url": "https://www.emol.com/noticias/Nacional/2026/12/24/1220898/ceo-abandona-chile-anglo-american.html"
-  },
-  {
-   "country": "CL",
-   "date": "2026-12-24",
-   "category": "보건의료",
-   "importance": "medium",
-   "title_ko": "칠레 보건부, 마포초강 관개 상추 유통 중단 권고",
-   "summary_ko": "마포초강 광산 폐기물 유출 사태와 관련해 시료에서 구리 수치가 비정상으로 나오자 보건부가 해당 상추의 유통 중단을 권고했다. 나머지 시료는 기준 내이며 중독 사례는 보고되지 않았다.",
-   "source": "Cooperativa",
-   "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/crisis-ambiental-minsal-pidio-no-comercializar-lechugas-regadas-por-el/2026-12-24/141719.html"
-  },
-  {
-   "country": "BZ",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "medium",
-   "title_ko": "정부, 강력범죄 확산 시 비상사태 재선포 준비",
-   "summary_ko": "벨리즈 정부가 폭력범죄가 확대될 경우 다시 비상사태를 선포할 준비가 되어 있다고 밝혔다. 12월 19~21일 주말 보복성 살인이 이어진 뒤의 발언이다.",
-   "source": "Breaking Belize News",
-   "url": "https://www.breakingbelizenews.com/2026/12/24/government-prepared-to-declare-another-state-of-emergency-if-violent-crime-escalates/"
-  },
-  {
-   "country": "BZ",
-   "date": "2026-12-24",
-   "category": "정세",
-   "importance": "low",
-   "title_ko": "1.61억 달러 중앙은행 신청사 계획에 총리·내각 난색",
-   "summary_ko": "벨리즈 총리와 내각이 중앙은행의 1.61억 달러 규모 신청사 계획에 호의적이지 않은 입장을 보였다. 사업 중단·축소 여부는 아직 밝혀지지 않았다.",
-   "source": "Breaking Belize News",
-   "url": "https://www.breakingbelizenews.com/2026/12/24/161-million-central-bank-headquarters-fails-to-impress-prime-minister-and-cabinet/"
-  },
-  {
-   "country": "BR",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "룰라 성탄 연설, 6x1 근무제 폐지·최저임금 인상 강조",
-   "summary_ko": "룰라 대통령이 성탄 대국민 연설에서 내년 최저임금 R$1,743(7.5% 인상), 소득세 R$5천 이하 면제, 기초식품 세금 폐지, 파르마시아 포풀라르 무상 의약품 복원 등을 언급했다. 파벌·민병대 대응과 주말 무료 대중교통도 공약했다.",
-   "source": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-faz-balanco-do-governo-em-pronunciamento-de-natal"
-  },
-  {
-   "country": "BO",
-   "date": "2026-12-24",
-   "category": "정세",
-   "importance": "medium",
-   "title_ko": "라파스, 홍수 피해로 비상사태·90일 애도 선포",
-   "summary_ko": "라파스 도의회가 사망 7명, 이재민 약 700명을 낸 홍수와 관련해 비상사태와 90일 애도를 선포했다. 소라타 광산에서는 광부 26명이 40시간 넘게 갇혔다가 구조됐다(사건일은 최근 며칠 내로 특정 불가).",
-   "source": "El Deber",
-   "url": "https://eldeber.com.bo/pais/riadas-inundaciones-paz-declara-emergencia-90-dias-duelo_1798143434"
-  },
-  {
-   "country": "BO",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "파스 대통령, 검찰총장 선출법 공포",
-   "summary_ko": "파스 대통령이 검찰총장 선출 절차를 정한 법을 공포해 90일의 기한이 시작됐다. 선출에는 의회 3분의 2 찬성이 필요하다(스니펫 기반).",
-   "source": "La Razón",
-   "url": "https://larazon.bo/nacional/2026/12/24/corre-plazo-de-90-dias-paz-promulga-ley-para-elegir-fiscal-general/"
-  },
-  {
-   "country": "BO",
-   "date": "2026-12-24",
-   "category": "보건의료",
-   "importance": "low",
-   "title_ko": "세관, AGEMED 미승인 밀수 화장품 20톤 폐기",
-   "summary_ko": "세관이 AGEMED 허가 없이 들어온 밀수 화장품 20톤 이상을 폐기했다.",
-   "source": "El Deber(eju.tv)",
-   "url": "https://eju.tv/2026/12/aduana-destruye-mas-de-20-toneladas-de-productos-cosmeticos-de-contrabando/"
-  },
-  {
-   "country": "AR",
-   "date": "2026-12-24",
-   "category": "정세",
-   "importance": "medium",
-   "title_ko": "파라과이강 클로린다 수위 사상 최고 기록",
-   "summary_ko": "파라과이강이 포르모사주 클로린다에서 9.24m로 역대 최고 수위를 기록해 방어시설을 보강하고 있다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/sociedad/2026/12/24/el-rio-paraguay-alcanzo-una-marca-historica-en-clorinda-y-refuerzan-las-defensas/"
-  },
-  {
-   "country": "AR",
-   "date": "2026-12-24",
-   "category": "정치·사회",
-   "importance": "low",
-   "title_ko": "정부, 12월 사회적 평온 강조",
-   "summary_ko": "정부는 12월 거리 시위가 적었던 점을 경제 안정 덕분이라고 평가했다.",
-   "source": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/24/en-el-gobierno-destacan-la-calma-social-de-diciembre-y-la-atribuyen-a-la-estabilidad-economica/"
+   "url": "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/"
   }
  ]
 }

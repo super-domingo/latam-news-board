@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T21:48:24+00:00",
+ "updated_at": "2026-12-30T21:49:05+00:00",
  "regulatory": [
   {
    "date": "2026-12-23",
@@ -32,6 +32,14 @@
    "summary_ko": "PAHO/WHO는 12월 20일 기준 보건부가 16개 지역 49개 군에서 34,314가구 피해와 17,261건의 진료를 집계했고, 대피 가구 11,788가구가 주로 아순시온과 프레시덴테 아예스에 있다고 밝혔다. 보건부는 100만 리터 이상 식수를 배포하고 대피소에 고정 진료소 4곳을 열었으며, 정신건강·심리사회 지원 필요성이 지적됐다(검색 스니펫 기반).",
    "importance": "medium",
    "url": "https://www.paho.org/es/noticias/22-12-2026-paraguay-emergencia-por-inundaciones-plantea-importantes-desafios-para-salud"
+  },
+  {
+   "date": "2026-12-22",
+   "agency": "MSPBS",
+   "title_ko": "PAHO, 아순시온 대피소 감염병 조기감지 체계 강화 지원…뎅기·렙토스피라증 우려",
+   "summary_ko": "PAHO/WHO가 파라과이 보건부의 아순시온 대피소 내 집단발병 조기 탐지를 지원한다. 과밀 대피소에서 뎅기와 렙토스피라증 등의 위험이 커질 수 있다고 지적했다(검색 스니펫 기반).",
+   "importance": "low",
+   "url": "https://www.paho.org/es/noticias/22-12-2026-paraguay-fortalece-deteccion-temprana-brotes-refugios-asuncion-con-apoyo-opsoms"
   },
   {
    "date": "2026-12-21",
