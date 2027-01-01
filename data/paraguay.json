@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-31T21:48:54+00:00",
+ "updated_at": "2027-01-01T21:48:11+00:00",
  "regulatory": [
+  {
+   "date": "2027-01-01",
+   "agency": "MSPBS",
+   "title_ko": "보건부, 홍수 대피소 질병 위험 경보…뎅기는 10월 이후 미확진, 쓰레기 누적이 최대 장애",
+   "summary_ko": "파라과이 보건부가 홍수 대피소의 질병 위험을 경보했다. 12/18 기준 뎅기는 10월 이후 확진이 없고 연 누계 294건이며, 이세이아스 프레테스 장관은 대피소 쓰레기 누적이 아르보바이러스 예방의 최대 장애라고 밝혔다. 대피소 주요 진료 사유는 호흡기·설사·피부질환이다(검색 스니펫 기반).",
+   "importance": "low",
+   "url": "https://www.abc.com.py/nacionales/2027/01/01/salud-alerta-por-riesgo-de-enfermedades-en-albergues-tras-inundaciones/"
+  },
   {
    "date": "2026-12-23",
    "agency": "IPS",
